@@ -7,7 +7,7 @@
     ],
     "deadline": "2026-12-14T13:00:00-08:00",
     "max_parallel": 3,
-    "reference": "Martyn, chat 2026-12-14: 'done, launch it' (17:5xZ), 'Proper fix' (17:48Z), reasoning effort high (17:27Z), $120 ceiling (14:55Z); hosts entry added by Martyn; per Romain https://github.com/lemma-ventures/scripps-private/issues/17#issuecomment-7696714240",
+    "reference": "Martyn, chat 2026-12-14: 'yes, run the full batch again' (19:2xZ) after being told a tail-only rerun is not possible; $120 ceiling (14:55Z), reasoning effort high (17:27Z); per Romain https://github.com/lemma-ventures/scripps-private/issues/17#issuecomment-7696714240",
     "total_cents": 12000
   },
   "cleanup_seconds": 360,
@@ -16,13 +16,13 @@
     "renderer-qualified": {
       "accepted_by": "Martyn",
       "path": "/Users/martynharler/repos/lemma/run180/private/qualification-loopback/qualification.json",
-      "reference": "chat 2026-12-14: Martyn 'done, launch it'; receipt from the 17:39Z qualify; batch 9 at ad647540 (cap 6144, effort high, split bind/dial)",
+      "reference": "chat 2026-12-14: Martyn 'yes, run the full batch again' (19:2xZ); receipt from the 17:39Z qualify; batch 10 at e5e76fb (limited disposition, cap 6144, effort high)",
       "sha256": "ac634d83001b2abfd24237275a16eb027ba65fb421361aae57b706882890d9c6"
     },
     "runtime-qualification": {
       "accepted_by": "Martyn",
       "path": "/Users/martynharler/repos/lemma/run180/private/qualification-loopback/qualification.json",
-      "reference": "chat 2026-12-14: Martyn 'done, launch it'; receipt from the 17:39Z qualify; batch 9 at ad647540 (cap 6144, effort high, split bind/dial)",
+      "reference": "chat 2026-12-14: Martyn 'yes, run the full batch again' (19:2xZ); receipt from the 17:39Z qualify; batch 10 at e5e76fb (limited disposition, cap 6144, effort high)",
       "sha256": "ac634d83001b2abfd24237275a16eb027ba65fb421361aae57b706882890d9c6"
     }
   },
@@ -64,55 +64,55 @@
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-01.md",
-      "sha256": "cbc3cbb55a1fec987e6458fa2bbefba208dbcafefaba1906c92d92c5a993e6d0"
+      "sha256": "acd6b33f7c9672760f2e521d8b41fe7f07b78da4d08d54be6d20de4cb24b2aa7"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-02.md",
-      "sha256": "f9fed10767f3382c1fb5d82f7a27e0023e520d8b634acfe35a6600d214e5d367"
+      "sha256": "4de7dfcd82d7480f93b5a494133ac0da0b393708d88df323ecac9e83201b887c"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-04.md",
-      "sha256": "af85853d35279e72108a98789654c3eee073abb412a825f0480baa179d0475a7"
+      "sha256": "910ef0150d1d615e6b062ac7026c65aef2b86abd603746132ab0364d92473ee1"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-05.md",
-      "sha256": "0f06970f126a8f3b82d74d5455eb964e9c4b489454529b18f2dbd04c9f1856e5"
+      "sha256": "88f4efba4dc80763695665044c8e244128a6af281a243e2af97f7dfc655da11f"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-06.md",
-      "sha256": "56024c179b92f7dfdb319ef12ec59b1a8bbe14c8602176a07eb368766487802a"
+      "sha256": "ca5d189e1680c89a328af4e1ec1f031017c76d503cee006252b99ab3c5e20867"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-07.md",
-      "sha256": "8c690c1a6e1219795316bf9938e390d05bbd56d7e5736209e584a628906183e1"
+      "sha256": "768529b6e745d7068816143cb99cd15bdf8e4eec25cf7f16874af639058086b8"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-08.md",
-      "sha256": "e16e8c8a3be2360bda8f3e3143be6ce39ea3bd32a94b24f20679694f24f9ee56"
+      "sha256": "e70ffa8a49aec5da9128bae01da408cfa8e954e21e9b34ea591b74e772c2a3e3"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-FIG.md",
-      "sha256": "42d34051f9ddc44f771ccb361c2e2e9d73d9a8811241492fc48bad21e6d853d5"
+      "sha256": "d6b2d2ed89af47bb427c0b00a05b665090fd930cbf62bedcdb1c3360a44063e7"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-P1.md",
-      "sha256": "1a48b8796e04bfbf232ca96662c117a48e53833b96f0971cda9305ad811158cb"
+      "sha256": "67e52c0479755ce7844ac2c45cd36b94e71bb85a115eaba08124135b9d3d48e1"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-P2.md",
-      "sha256": "bab9f7f0e3831085922bc3b42f04be0a6f540c0d44db9cecbb5f3e098e8c089b"
+      "sha256": "b7a2463cf81cd4f5d0191635a91c8ad0b93a280bf4590c81fa36f25488674237"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-P3.md",
-      "sha256": "e24b8b2dad78cc1f86ea558a1e8ebade19eb066352561f3981d36c1d31ab02eb"
+      "sha256": "392c91ddfeba629a6ee8c7db0f1acbeb648f0233c683021d84381fb053b5070c"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-REP.md",
-      "sha256": "b9123172f3765369e48518e6c97a9d48431aea324e7affc1e9434d18eccc63e6"
+      "sha256": "326852d481d4781ad6067c8c928abdcddcd67c8d00df4d1f417569339d080f40"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/publishing.md",
-      "sha256": "6e62d2c6ccf025449c8df10c41b9a076f557140ed16e83cfa787bdf821bb3c5a"
+      "sha256": "06d9c54bdcb46adc763430ec87729b44db1c5b0781eee64f00c3ad34364c5701"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/__init__.py",
@@ -128,7 +128,7 @@
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/engine.py",
-      "sha256": "cffbcf529cb7f432e5dd25ecbf2d0d02770eca468a225f1d29e4ffddac25d874"
+      "sha256": "5d927bb7103a58712edcf9b1890a22aa3dfebba00c34941c44ff37cda6252dad"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/handoff.py",
@@ -140,7 +140,7 @@
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py",
-      "sha256": "537b2d0efd8d4a22a0e8b75264a1c4088db7180fad452ffb55d9f356044e1bbf"
+      "sha256": "1915f2e5813fe260b9b67df12420d78e95130e2edda34eb7246fb02acde51576"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/plan.py",
@@ -201,7 +201,7 @@
     "shield_bind": "127.0.0.1",
     "shield_host": "host.docker.internal",
     "shield_port": 18901,
-    "shield_registry": "/Users/martynharler/repos/lemma/run180/private/shield-registry-11",
+    "shield_registry": "/Users/martynharler/repos/lemma/run180/private/shield-registry-12",
     "shield_state": "/Users/martynharler/.captaincode/shield-openshell"
   },
   "schema_version": 1,
