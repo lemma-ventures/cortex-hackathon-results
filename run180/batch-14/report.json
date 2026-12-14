@@ -6,7 +6,7 @@
   "kind": "experiment_batch_report",
   "mode": "live_execution",
   "plan_sha256": "156fae57a69b9e99556e6bd2d02b02f1db8ea2918693e934313156fce13aa48c",
-  "reserved_cents": 4608,
+  "reserved_cents": 4561,
   "schema_version": 1,
   "scientific_acceptance": false,
   "stages": {
@@ -83,10 +83,20 @@
       "status": "succeeded"
     },
     "RUN-06": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 92396,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-06/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T23:41:09.110899+00:00",
+      "status": "running"
     },
     "RUN-07": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 92398,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-07/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T23:41:09.120894+00:00",
+      "status": "running"
     },
     "RUN-08": {
       "status": "pending"
@@ -102,28 +112,64 @@
       "status": "pending"
     },
     "RUN-P1": {
+      "accounting": {
+        "committed_usd": "4.3224125",
+        "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+        "requests": 42
+      },
       "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 433,
+      "ended_at": "2026-12-14T23:39:08.577823+00:00",
       "pid": 85241,
+      "reason": "Verified execution output; its sources did not cover part of the question, see uncertainties. Human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-P1/result.json",
+        "sha256": "615bb3cb4da003898f4eae0d31fb5585bc7393165cd7e257260be32c6f24dfdb"
+      },
       "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-P1/request.json",
       "reserved_cents": 1500,
       "started_at": "2026-12-14T23:33:10.401449+00:00",
-      "status": "running"
+      "status": "succeeded"
     },
     "RUN-P2": {
+      "accounting": {
+        "committed_usd": "5.7568378",
+        "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+        "requests": 42
+      },
       "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 576,
+      "ended_at": "2026-12-14T23:38:40.735816+00:00",
       "pid": 85243,
+      "reason": "Verified execution output; its sources did not cover part of the question, see uncertainties. Human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-P2/result.json",
+        "sha256": "fa9454a263cac8226e13df0aa123de2949a99f391b525a89bde57dcb3ab6c6d3"
+      },
       "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-P2/request.json",
       "reserved_cents": 1500,
       "started_at": "2026-12-14T23:33:10.409503+00:00",
-      "status": "running"
+      "status": "succeeded"
     },
     "RUN-P3": {
+      "accounting": {
+        "committed_usd": "4.4348616",
+        "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+        "requests": 49
+      },
       "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 444,
+      "ended_at": "2026-12-14T23:41:07.548696+00:00",
       "pid": 85245,
+      "reason": "Verified execution output; its sources did not cover part of the question, see uncertainties. Human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-P3/result.json",
+        "sha256": "0cdff7f0bc6b036879d0d7a93b9d472caea3f84c0d47ba0aa427086a6b5607c7"
+      },
       "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-P3/request.json",
       "reserved_cents": 1500,
       "started_at": "2026-12-14T23:33:10.416341+00:00",
-      "status": "running"
+      "status": "succeeded"
     },
     "RUN-PLAY": {
       "reason": "Optional stage disabled in the frozen plan.",
@@ -134,5 +180,5 @@
     }
   },
   "total_cents": 12000,
-  "updated_at": "2026-12-14T23:33:10.422789+00:00"
+  "updated_at": "2026-12-14T23:41:09.127526+00:00"
 }

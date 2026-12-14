@@ -10,10 +10,20 @@
   ],
   "missing_or_failed": {
     "RUN-06": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 92396,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-06/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T23:41:09.110899+00:00",
+      "status": "running"
     },
     "RUN-07": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 92398,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-07/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T23:41:09.120894+00:00",
+      "status": "running"
     },
     "RUN-08": {
       "status": "pending"
@@ -23,30 +33,6 @@
     },
     "RUN-FIG": {
       "status": "pending"
-    },
-    "RUN-P1": {
-      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
-      "pid": 85241,
-      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-P1/request.json",
-      "reserved_cents": 1500,
-      "started_at": "2026-12-14T23:33:10.401449+00:00",
-      "status": "running"
-    },
-    "RUN-P2": {
-      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
-      "pid": 85243,
-      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-P2/request.json",
-      "reserved_cents": 1500,
-      "started_at": "2026-12-14T23:33:10.409503+00:00",
-      "status": "running"
-    },
-    "RUN-P3": {
-      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
-      "pid": 85245,
-      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-P3/request.json",
-      "reserved_cents": 1500,
-      "started_at": "2026-12-14T23:33:10.416341+00:00",
-      "status": "running"
     },
     "RUN-REP": {
       "status": "pending"
@@ -202,6 +188,153 @@
         "stage": "RUN-05",
         "uncertainties": [
           "Phenotypic candidate only: no direct STING/MEF2 engagement; myelin is not A\u03b2; BV2 is cytotoxicity-confounded."
+        ]
+      }
+    },
+    "RUN-P1": {
+      "artifact_sha256": "bd6b7ab92f3637a5c56d115c558503b8ac8ea7f7b8d44436b2c28b7d517de638",
+      "evidence": {
+        "candidate": {
+          "action": "inhibitor",
+          "compound_id": "InvivoGen:inh-h151",
+          "compound_name": "H-151",
+          "support": "Functional; binding unverified",
+          "target": "STING"
+        },
+        "claims": [
+          {
+            "locator": "pp.2,13; Methods",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 is a STING antagonist (inh-h151); mice received 15 mg/kg i.p. thrice weekly for 4 months.",
+            "support": "observed"
+          },
+          {
+            "locator": "pp.6-7,26; Fig.3; ED Fig.7",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 reduced plaques and improved OLM in aged 5xFAD mice; ORM was not significantly affected.",
+            "support": "observed"
+          },
+          {
+            "locator": "pp.8-9; Figs.4l,5m",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 blocked IRF3 activity and preserved A\u03b2 uptake; MEF2C knockout abolished preservation in human iMGs.",
+            "support": "observed"
+          },
+          {
+            "locator": "Annotation rows 3-173",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "No H-151 record appears in 171 compounds; structure, potency and selectivity are unverified.",
+            "support": "not-supported"
+          }
+        ],
+        "data_coverage": {
+          "collections": 2,
+          "compound_records": 171,
+          "fetched": 8,
+          "pages": 34
+        },
+        "disposition": "limited",
+        "schema_version": 1,
+        "stage": "RUN-P1",
+        "uncertainties": [
+          "No direct binding, potency, selectivity, gene ID or structure in granted sources.",
+          "Peripheral or other brain-cell effects cannot be excluded (Lee p.11)."
+        ]
+      }
+    },
+    "RUN-P2": {
+      "artifact_sha256": "1f84687a69196da59ecfeca66d4b3282a52b1e8463bf8f99c451c04f00eda35c",
+      "evidence": {
+        "candidate": {
+          "action": "inhibitor/antagonist",
+          "chemical_identity": "unknown",
+          "compound_id": "H-151",
+          "compound_name": "H-151",
+          "support": "Rescue of amyloid phenotypes and MEF2C-dependent uptake",
+          "target": "STING"
+        },
+        "claims": [
+          {
+            "locator": "PDF pp.6-7, Fig.3b-g",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 improved spatial memory and reduced amyloid plaque burden in aged 5xFAD mice.",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF pp.8-9, Fig.5m",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 preserved A\u03b2 uptake in stimulated SIM-A9 and WT human iMGs, but not MEF2C-KO iMGs.",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF pp.8-9, Fig.4l-o",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 blocked IRF3 responses and preserved MEF2A/C binding at phagocytosis enhancers.",
+            "support": "observed"
+          },
+          {
+            "locator": "Sheet 1, rows 3-173, columns B,C,AB",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "No H-151 or STING entry was found in the 171-compound Informer annotation.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "informer_rows_checked": 171,
+          "primary_matches": 1,
+          "sources_fetched": 5
+        },
+        "disposition": "limited",
+        "schema_version": 1,
+        "stage": "RUN-P2",
+        "uncertainties": [
+          "No granted H-151 SMILES/CAS or independent identity check.",
+          "Systemic treatment permits peripheral/other-cell contributions (Lee p.11)."
+        ]
+      }
+    },
+    "RUN-P3": {
+      "artifact_sha256": "62bc114e6ed8d03777d7a4e033dd577c5a097b0f1c419fe14fe019525af6101a",
+      "evidence": {
+        "candidate": null,
+        "claims": [
+          {
+            "locator": "PDF p13, Methods",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 (InvivoGen inh-h151) was the STING inhibitor; mice received 15 mg/kg i.p. thrice weekly for 4 months.",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF p6, main text",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 improved spatial memory and reduced plaque area/size in aged 5xFAD mice; object-recognition memory was unchanged.",
+            "support": "observed"
+          },
+          {
+            "locator": "Annotation rows 3-173",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "No H-151, diABZI, STING or TMEM173 entry occurs in the 171 rows; no exact match is established.",
+            "support": "observed"
+          },
+          {
+            "locator": "Results, As acknowledged above",
+            "source_sha256": "3029ad3dbe7d2bb1c75829aea44f42336fe06dce0a699e79fa05e40e7ed6a303",
+            "statement": "Target-class selectivity was not acquired; genetic cross-validation is advised.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "candidate_matches": 0,
+          "compounds_reviewed": 171,
+          "sources_fetched": 9,
+          "sources_read": 5
+        },
+        "disposition": "limited",
+        "schema_version": 1,
+        "stage": "RUN-P3",
+        "uncertainties": [
+          "Missing H-151/diABZI structures, stereochemistry, salt/prodrug status and compound-specific selectivity; identity testing is impossible.",
+          "Systemic dosing cannot isolate microglial effects; 5xFAD lacks full sporadic AD/tau complexity (Lee PDF p11)."
         ]
       }
     }
