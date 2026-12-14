@@ -1,0 +1,77 @@
+{
+  "complete": false,
+  "cost_note": "Reservations are upper bounds, not billed cost. A cleaned-up stage keeps what its Shield audit committed, including the full hold of any reply without a bill.",
+  "deadline": "2026-12-14T19:00:00-08:00",
+  "experiment_mode": "discovery",
+  "kind": "experiment_batch_report",
+  "mode": "live_execution",
+  "plan_sha256": "156fae57a69b9e99556e6bd2d02b02f1db8ea2918693e934313156fce13aa48c",
+  "reserved_cents": 1500,
+  "schema_version": 1,
+  "scientific_acceptance": false,
+  "stages": {
+    "RUN-00": {
+      "reason": "Consumed pinned, accepted qualification evidence.",
+      "status": "succeeded"
+    },
+    "RUN-01": {
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 66536,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-01/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T23:13:24.603312+00:00",
+      "status": "running"
+    },
+    "RUN-02": {
+      "status": "pending"
+    },
+    "RUN-03": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-04": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-05": {
+      "status": "pending"
+    },
+    "RUN-06": {
+      "status": "pending"
+    },
+    "RUN-07": {
+      "status": "pending"
+    },
+    "RUN-08": {
+      "status": "pending"
+    },
+    "RUN-09": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-10": {
+      "status": "pending"
+    },
+    "RUN-FIG": {
+      "status": "pending"
+    },
+    "RUN-P1": {
+      "status": "pending"
+    },
+    "RUN-P2": {
+      "status": "pending"
+    },
+    "RUN-P3": {
+      "status": "pending"
+    },
+    "RUN-PLAY": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-REP": {
+      "status": "pending"
+    }
+  },
+  "total_cents": 12000,
+  "updated_at": "2026-12-14T23:13:24.612351+00:00"
+}

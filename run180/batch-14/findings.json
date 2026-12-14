@@ -1,0 +1,57 @@
+{
+  "benchmark_scored": false,
+  "independently_accepted": false,
+  "kind": "exploratory_findings",
+  "limitations": [
+    "Exploratory matches; no predefined reference answers or benchmark score.",
+    "Data gaps and unsuccessful agents are not evidence of absence.",
+    "No claim of team superiority without a matched single-agent baseline.",
+    "Scientific and disclosure review are pending."
+  ],
+  "missing_or_failed": {
+    "RUN-01": {
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 66536,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-01/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T23:13:24.603312+00:00",
+      "status": "running"
+    },
+    "RUN-02": {
+      "status": "pending"
+    },
+    "RUN-05": {
+      "status": "pending"
+    },
+    "RUN-06": {
+      "status": "pending"
+    },
+    "RUN-07": {
+      "status": "pending"
+    },
+    "RUN-08": {
+      "status": "pending"
+    },
+    "RUN-10": {
+      "status": "pending"
+    },
+    "RUN-FIG": {
+      "status": "pending"
+    },
+    "RUN-P1": {
+      "status": "pending"
+    },
+    "RUN-P2": {
+      "status": "pending"
+    },
+    "RUN-P3": {
+      "status": "pending"
+    },
+    "RUN-REP": {
+      "status": "pending"
+    }
+  },
+  "mode": "live_execution",
+  "reports": {},
+  "schema_version": 1
+}

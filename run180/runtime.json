@@ -6,7 +6,7 @@
   "agent": "/Users/martynharler/repos/lemma/run180/private/agent.json",
   "delegator": "/Users/martynharler/.config/scripps-mcp/delegator",
   "shield_state": "/Users/martynharler/.captaincode/shield-openshell",
-  "shield_registry": "/Users/martynharler/repos/lemma/run180/private/shield-registry-12",
+  "shield_registry": "/Users/martynharler/repos/lemma/run180/private/shield-registry-14",
   "gateway_registration": "/Users/martynharler/.config/openshell/gateway.d/captain-shield.toml",
   "shield_host": "host.docker.internal",
   "shield_port": 18901,
