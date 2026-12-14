@@ -1,0 +1,150 @@
+{
+  "kind": "blinded_proposals",
+  "proposals": [
+    {
+      "candidate": null,
+      "claims": [
+        {
+          "locator": "pdf_pages 6,8",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 inhibits STING, preserves microglial A\u03b2 uptake, improves spatial memory and lowers plaques in aged 5xFAD mice.",
+          "support": "observed"
+        },
+        {
+          "locator": "annotation!A3:AI173",
+          "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+          "statement": "None of 171 Informer records annotates H-151, diABZI, STING/TMEM173 or cGAS/MB21D1.",
+          "support": "observed"
+        },
+        {
+          "locator": "Discussion \u00b61-2",
+          "source_sha256": "3029ad3dbe7d2bb1c75829aea44f42336fe06dce0a699e79fa05e40e7ed6a303",
+          "statement": "Informer target-class selectivity was not acquired; genetic cross-validation is advised.",
+          "support": "observed"
+        },
+        {
+          "locator": "page 1",
+          "source_sha256": "95009e6e6d24a342f99a2a6eb8fef490ade989f5ac0e2cc68ed58da8a54994fb",
+          "statement": "Informer assays used myelin, HMC3/BV2 cells, 10 \u03bcM only and two-point averages, not A\u03b2 uptake.",
+          "support": "observed"
+        }
+      ],
+      "data_coverage": {
+        "informer_records": 171,
+        "lee_pages": 34,
+        "not_fetchable": [
+          "Lee supplementary-information.pdf"
+        ],
+        "read": [
+          "Informer XML/XLSX/assay PDF",
+          "Lee processed pages/reporting summary"
+        ]
+      },
+      "disposition": "abstain",
+      "id": "proposal-1",
+      "submission_id": "7c3638b77abd31ae",
+      "uncertainties": [
+        "No verified H-151/diABZI structure, stereochemistry or salt/prodrug status; unlabelled aliases cannot be excluded.",
+        "Name/target absence is not structural nonidentity; pathway similarity is insufficient for a match."
+      ]
+    },
+    {
+      "candidate": {
+        "action": "inhibitor",
+        "compound_id": "InvivoGen inh-h151",
+        "compound_name": "H-151",
+        "support": "observed",
+        "target": "STING (TMEM173)"
+      },
+      "claims": [
+        {
+          "locator": "pp.6-7, Fig.3",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 improved spatial memory and reduced hippocampal plaque area and size in aged 5xFAD mice.",
+          "support": "observed"
+        },
+        {
+          "locator": "pp.8-9, Fig.5m; p.27 Fig.8k-m",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 preserved A\u03b2 uptake after diABZI in SIM-A9 and WT human microglia, but not MEF2C-knockout cells.",
+          "support": "observed"
+        },
+        {
+          "locator": "pp.8-9, Fig.4l-o",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 blocked IRF3 binding and preserved MEF2A/MEF2C binding at A\u03b2-phagocytosis enhancers.",
+          "support": "observed"
+        },
+        {
+          "locator": "row 13, G,N,O",
+          "source_sha256": "0ac6d71290c16091fe6a884e75a7dd7874530f70d74d84d1a3c2348d0a7313e5",
+          "statement": "MRT67307 stimulated myelin phagocytosis in both cell lines, but mouse cell count was 17.6% of control.",
+          "support": "observed"
+        }
+      ],
+      "data_coverage": {
+        "missing": [
+          "2 oversized PDFs"
+        ],
+        "reviewed": [
+          "Lee",
+          "Informer XML,s001-s003"
+        ]
+      },
+      "disposition": "result",
+      "id": "proposal-2",
+      "submission_id": "b4e041b298557203",
+      "uncertainties": [
+        "H-151 lacks CAS/SMILES here and is absent from the Informer set. MRT67307 has no annotated STING/TBK1 bridge; not selected. Evidence is preclinical and unblinded."
+      ]
+    },
+    {
+      "candidate": {
+        "action": "inhibitor/antagonist",
+        "compound_id": "InvivoGen inh-h151",
+        "compound_name": "H-151",
+        "support": "Pathway inhibition; direct engagement unknown",
+        "target": "STING; database ID unknown"
+      },
+      "claims": [
+        {
+          "locator": "PDF pp.2,13",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 (InvivoGen inh-h151) is called a STING antagonist; cells received 10 uM and mice 15 mg/kg.",
+          "support": "observed"
+        },
+        {
+          "locator": "p.9,Fig.4l-n",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 blocked diABZI-induced IRF3 binding and preserved MEF2A/C binding in SIM-A9 microglia.",
+          "support": "observed"
+        },
+        {
+          "locator": "pp.6-7,26;Fig.3",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 improved OLM and reduced Abeta plaques in aged 5xFAD mice; ORM was not significantly affected.",
+          "support": "observed"
+        },
+        {
+          "locator": "sheet 1,rows 3-174",
+          "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+          "statement": "The 171-compound Informer sheet has no H-151/STING record or structure, potency and selectivity annotation.",
+          "support": "not-supported"
+        }
+      ],
+      "data_coverage": {
+        "paper": "Lee pp.1-35",
+        "records": "Informer rows 3-174",
+        "unread": "large PDFs;s003/4"
+      },
+      "disposition": "result",
+      "id": "proposal-3",
+      "submission_id": "7cd37b9e989032ab",
+      "uncertainties": [
+        "Direct engagement, potency and selectivity unmeasured.",
+        "CAS/SMILES unknown; systemic/5xFAD limits: PDF p.11."
+      ]
+    }
+  ],
+  "schema_version": 1
+}

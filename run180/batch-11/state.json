@@ -2,7 +2,7 @@
   "cleanup_failed": false,
   "plan_sha256": "4c537553454df5d36e40996c8d34e7a8b8c6f90495d73363a01b5049104ea006",
   "rehearsal": false,
-  "reserved_cents": 4604,
+  "reserved_cents": 3372,
   "schema_version": 1,
   "stages": {
     "RUN-00": {
@@ -78,10 +78,20 @@
       "status": "succeeded"
     },
     "RUN-06": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 85820,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-06/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T18:26:36.549493+00:00",
+      "status": "running"
     },
     "RUN-07": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 85822,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-07/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T18:26:36.560573+00:00",
+      "status": "running"
     },
     "RUN-08": {
       "status": "pending"
@@ -97,28 +107,64 @@
       "status": "pending"
     },
     "RUN-P1": {
+      "accounting": {
+        "committed_usd": "0.3789884",
+        "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+        "requests": 31
+      },
       "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 38,
+      "ended_at": "2026-12-14T18:24:26.268447+00:00",
       "pid": 78354,
+      "reason": "Verified execution output; human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P1/result.json",
+        "sha256": "94b9f33f76599a92c90a1291345abd4390f6930b298fb7bceeece783ad692766"
+      },
       "request": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P1/request.json",
       "reserved_cents": 1500,
       "started_at": "2026-12-14T18:18:19.219497+00:00",
-      "status": "running"
+      "status": "succeeded"
     },
     "RUN-P2": {
+      "accounting": {
+        "committed_usd": "1.3509515",
+        "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+        "requests": 41
+      },
       "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 136,
+      "ended_at": "2026-12-14T18:26:02.751514+00:00",
       "pid": 78357,
+      "reason": "Verified execution output; human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P2/result.json",
+        "sha256": "3fbd630c805532d26612ceef76649be14637abf9d1799c1ce717e786eeb60833"
+      },
       "request": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P2/request.json",
       "reserved_cents": 1500,
       "started_at": "2026-12-14T18:18:19.230046+00:00",
-      "status": "running"
+      "status": "succeeded"
     },
     "RUN-P3": {
+      "accounting": {
+        "committed_usd": "0.9365255",
+        "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+        "requests": 36
+      },
       "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 94,
+      "ended_at": "2026-12-14T18:26:35.383551+00:00",
       "pid": 78359,
+      "reason": "Verified execution output; human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P3/result.json",
+        "sha256": "2068d95e3f3d0dbbfe411445f09a229552b72f889c7b75aea5682623e7295ef8"
+      },
       "request": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P3/request.json",
       "reserved_cents": 1500,
       "started_at": "2026-12-14T18:18:19.237979+00:00",
-      "status": "running"
+      "status": "abstained"
     },
     "RUN-PLAY": {
       "reason": "Optional stage disabled in the frozen plan.",
@@ -129,5 +175,5 @@
     }
   },
   "started_at": "2026-12-14T17:57:18.320442+00:00",
-  "updated_at": "2026-12-14T18:18:19.247208+00:00"
+  "updated_at": "2026-12-14T18:26:36.567857+00:00"
 }

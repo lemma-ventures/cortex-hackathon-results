@@ -1,0 +1,48 @@
+{
+  "accounting": {
+    "committed_usd": "1.3509515",
+    "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+    "requests": 41
+  },
+  "agent_exit": 0,
+  "artifacts": [
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P2/outputs/envelope.json",
+      "sha256": "2f996f6588ca706da80df7ebcebebe401690d580517c4e63918339e02bd343bb"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P2/outputs/evidence.json",
+      "sha256": "9f7119aeb15506752792e48959bc2a5df40b9be7b81cb9e3ad95e45ec14eba02"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P2/outputs/manifest.json",
+      "sha256": "110c918939fcd8d7fa712d2f7af3bfc3b9b52c8e1e47552429ef8a1db5ed2c4c"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P2/transcript.jsonl",
+      "sha256": "f2540ac2823f9483032d91580c6ae03e03d6b3f0d03700d9f68bd8525f264be3"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P2/shield-audit.jsonl",
+      "sha256": "dc9472e44ca5279b2bea16f91a7c32d2ec5a4989a051bc114ea3ef208d3207f4"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P2/effective-policy.json",
+      "sha256": "d26711ad579826476466c36c683ac944682d15fb486e8a792cf94e1b565f3111"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P2/cleanup.json",
+      "sha256": "0c6c4b2fd3681fc00c49376f4c4d959575e0a97c53b7e21ebf7b07faeb841966"
+    }
+  ],
+  "blinded_packet_id": null,
+  "bundle_verified": true,
+  "capture_note": "Worker transcript and Shield audit; not a full server MCP replay.",
+  "cleanup_ok": true,
+  "request_sha256": "9498753af216469f37e599c750448a3d52026108b1e95f587048253668c9c8e0",
+  "result_token_id": "tk4d373632b7b0a6cc",
+  "schema_version": 1,
+  "stage": "RUN-P2",
+  "status": "succeeded",
+  "token_exposure": "The agent could read its session token through bash. It was revoked at cleanup, and neither the report nor the transcript contains it raw or as hex, percent or base64."
+}
