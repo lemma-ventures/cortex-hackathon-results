@@ -1,6 +1,13 @@
 {
   "deadline": 1797281610.0,
   "entries": {
+    "01dfc601-01b3-422b-a6c3-f889598fb920": {
+      "active": true,
+      "cents": 1500,
+      "deadline": 1797281093.09746,
+      "requests": 120,
+      "stage": "RUN-FIG"
+    },
     "746149d6-9d42-4d53-bab8-7cc1d22fbd74": {
       "active": false,
       "cents": 42,
@@ -16,8 +23,8 @@
       "stage": "RUN-P3"
     },
     "a9662779-1a69-42e4-a55e-d040583cf2cd": {
-      "active": true,
-      "cents": 1500,
+      "active": false,
+      "cents": 52,
       "deadline": 1797280702.012652,
       "requests": 120,
       "stage": "RUN-08"

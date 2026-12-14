@@ -2,7 +2,7 @@
   "cleanup_failed": false,
   "plan_sha256": "99a9d24ec59d6ea936b28330d56ee478b92f176520cedf20671d01cd613339a1",
   "rehearsal": false,
-  "reserved_cents": 2001,
+  "reserved_cents": 2053,
   "schema_version": 1,
   "stages": {
     "RUN-00": {
@@ -118,12 +118,24 @@
       "status": "abstained"
     },
     "RUN-08": {
+      "accounting": {
+        "committed_usd": "0.514252925",
+        "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+        "requests": 28
+      },
       "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 52,
+      "ended_at": "2026-12-14T20:14:51.740014+00:00",
       "pid": 17041,
+      "reason": "Verified execution output; its sources did not cover part of the question, see uncertainties. Human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-08/result.json",
+        "sha256": "761696aa1ad1755d47ef7615a0acd38d62018af7d1a90a113fef1bd7bc6023d8"
+      },
       "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-08/request.json",
       "reserved_cents": 1500,
       "started_at": "2026-12-14T20:08:22.012979+00:00",
-      "status": "running"
+      "status": "succeeded"
     },
     "RUN-09": {
       "reason": "Optional stage disabled in the frozen plan.",
@@ -133,7 +145,12 @@
       "status": "pending"
     },
     "RUN-FIG": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 24567,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-FIG/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T20:14:53.097750+00:00",
+      "status": "running"
     },
     "RUN-P1": {
       "accounting": {
@@ -204,5 +221,5 @@
     }
   },
   "started_at": "2026-12-14T19:22:45.652087+00:00",
-  "updated_at": "2026-12-14T20:08:22.023806+00:00"
+  "updated_at": "2026-12-14T20:14:53.108179+00:00"
 }

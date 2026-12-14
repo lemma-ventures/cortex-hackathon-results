@@ -9,19 +9,16 @@
     "Scientific and disclosure review are pending."
   ],
   "missing_or_failed": {
-    "RUN-08": {
-      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
-      "pid": 17041,
-      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-08/request.json",
-      "reserved_cents": 1500,
-      "started_at": "2026-12-14T20:08:22.012979+00:00",
-      "status": "running"
-    },
     "RUN-10": {
       "status": "pending"
     },
     "RUN-FIG": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 24567,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-FIG/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T20:14:53.097750+00:00",
+      "status": "running"
     },
     "RUN-REP": {
       "status": "pending"
@@ -270,6 +267,61 @@
         "stage": "RUN-07",
         "uncertainties": [
           "No H-151 structure, direct engagement or selectivity; systemic treatment permits nonmicroglial effects (Lee pdf_page 11)."
+        ]
+      }
+    },
+    "RUN-08": {
+      "artifact_sha256": "d5854cc8555553b177519e7c2a526cc3182546162c740a3be7d9e8c3558de14f",
+      "evidence": {
+        "candidate": {
+          "shortlist": [
+            {
+              "action": "inhibitor",
+              "claim_strength": "moderate/low",
+              "compound_id": "InvivoGen inh-h151",
+              "compound_name": "H-151",
+              "support": "preclinical;unmatched",
+              "target": "STING (TMEM173)"
+            }
+          ]
+        },
+        "claims": [
+          {
+            "locator": "claims[1-2]: rows3-173; Lee pp.6,9-10 Fig.5m",
+            "source_sha256": "c79bc97caa3bd4531de8834dff9267c29a7fdde25f98c23fadfd6f9cb285e6bc",
+            "statement": "H-151 has functional support but no Informer identity; tentative biological match only.",
+            "submission_id": "16a01590d47349f2",
+            "support": "inferred"
+          },
+          {
+            "locator": "C14,D14,N14,T14:V14,X14,AB14",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "Abstain: bemcentinib (AXL 14 nM) flags cytotoxicity/phagocytosis inhibition.",
+            "submission_id": "6236a9115662e5f0",
+            "support": "observed"
+          },
+          {
+            "locator": "p.1 Experimental details",
+            "source_sha256": "95009e6e6d24a342f99a2a6eb8fef490ade989f5ac0e2cc68ed58da8a54994fb",
+            "statement": "Abstain: myelin BV2/HMC3 single 10 \u00b5M assay cannot establish A\u03b2/STING match.",
+            "submission_id": "fe1b18d6814fb72f",
+            "support": "inferred"
+          }
+        ],
+        "data_coverage": {
+          "RUN-06": "1 qualified,2 abstain",
+          "RUN-07": "3 abstain",
+          "duplicates": 1,
+          "missing": 0,
+          "proposals": 3,
+          "reviewed": 3
+        },
+        "disposition": "limited",
+        "schema_version": 1,
+        "stage": "RUN-08",
+        "uncertainties": [
+          "RUN-06 qualified H-151; RUN-07 rejected identity. No structure, direct engagement or selectivity; systemic effects/no blinding.",
+          "Follow-up: structure/SMILES, STING engagement, pathway-blockade rescue. Duplicates counted once"
         ]
       }
     },
