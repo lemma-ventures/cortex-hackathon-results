@@ -52,3 +52,7 @@ published artifacts live on the dataset host, sealed by each run's envelope.
 - `committed_usd` in a result is a reservation-based upper bound, not an
   invoice. A reply lost upstream keeps its full reservation.
 - Claims in `evidence.json` are the agents' own, pending human review.
+
+## Licence
+
+Lemma Ventures AG's own content is licensed under [CC BY 4.0](LICENSE). Excerpts from Lee et al. 2026 (*Nature*) remain under CC BY-NC-ND 4.0, and excerpts from the AD Informer Set paper (Potjewyd et al. 2022) remain under CC BY 4.0. See [`NOTICE.md`](NOTICE.md) for the full attributions.
