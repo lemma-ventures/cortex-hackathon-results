@@ -1,0 +1,49 @@
+{
+  "accounting": {
+    "committed_usd": "0.3714674",
+    "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+    "requests": 34
+  },
+  "agent_exit": 0,
+  "artifacts": [
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-05/outputs/envelope.json",
+      "sha256": "83c21a25cb713871370114cfdca734926df75e68908f464439e58d854eed1e54"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-05/outputs/evidence.json",
+      "sha256": "d1796a4dd588a4d4503d15cf65fba6b0773571d2f24af0ac6948d5af489600f9"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-05/outputs/manifest.json",
+      "sha256": "9e004d96d6910ded03016adb1a13512dabb3f361ce19060fa00d950d0471a9dc"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-05/transcript.jsonl",
+      "sha256": "a527c4d4b87a7f2e65ccb7fccaea1c173082feb3838d785217c0dd15a5c6cecb"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-05/shield-audit.jsonl",
+      "sha256": "295060454dd522d7a010df8e4d0c6b7bf45712a4a946a303f80d46f5613ec081"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-05/effective-policy.json",
+      "sha256": "21ee6538ea55d3e25a7e897bb97da0a03d77b2eb7ac55d82c1f29749089bed8c"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-05/cleanup.json",
+      "sha256": "b47b41604dd6a61e9f85cb974ef5d3a4c640fc64be74b7ebb16d36be263df71f"
+    }
+  ],
+  "blinded_packet_id": null,
+  "bundle_verified": true,
+  "capture_note": "Worker transcript and Shield audit; not a full server MCP replay.",
+  "cleanup_ok": true,
+  "disposition": "abstain",
+  "request_sha256": "c9f15927e5257f2db1bcc6f549555ee607aef07caaec6fe3ddae73130ce1622c",
+  "result_token_id": "tk4c9a2a445086ae4e",
+  "schema_version": 1,
+  "stage": "RUN-05",
+  "status": "abstained",
+  "token_exposure": "The agent could read its session token through bash. It was revoked at cleanup, and neither the report nor the transcript contains it raw or as hex, percent or base64."
+}

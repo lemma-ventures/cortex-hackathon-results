@@ -9,17 +9,6 @@
     "Scientific and disclosure review are pending."
   ],
   "missing_or_failed": {
-    "RUN-02": {
-      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
-      "pid": 80707,
-      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-02/request.json",
-      "reserved_cents": 1500,
-      "started_at": "2026-12-14T19:29:42.758158+00:00",
-      "status": "running"
-    },
-    "RUN-05": {
-      "status": "pending"
-    },
     "RUN-06": {
       "status": "pending"
     },
@@ -36,13 +25,28 @@
       "status": "pending"
     },
     "RUN-P1": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 98431,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-P1/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T19:47:56.338659+00:00",
+      "status": "running"
     },
     "RUN-P2": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 98433,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-P2/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T19:47:56.347627+00:00",
+      "status": "running"
     },
     "RUN-P3": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 98435,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-P3/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T19:47:56.354546+00:00",
+      "status": "running"
     },
     "RUN-REP": {
       "status": "pending"
@@ -97,6 +101,99 @@
         "stage": "RUN-01",
         "uncertainties": [
           "Human efficacy unproven; systemic H-151 may act outside microglia; 5xFAD lacks sporadic/tau AD (Lee p11)"
+        ]
+      }
+    },
+    "RUN-02": {
+      "artifact_sha256": "6358ad3e76ef2d77a15e08a5758a9a2b9dd7777d327f6b2f3a3bfc2fc1910df3",
+      "evidence": {
+        "candidate": null,
+        "claims": [
+          {
+            "locator": "pp1-2",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "Lee tested cGAS-STING-TBK1-IRF3/NF-kB\u2192MEF2C; H-151 inhibits STING.",
+            "support": "observed"
+          },
+          {
+            "locator": "rows3-173; FLT3 rows56,98",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "No cGAS/STING/TMEM173, MEF2C, IRF3, H-151 or diABZI among 171 records; FLT3 hits: Quizartinib, UNC2025.",
+            "support": "observed"
+          },
+          {
+            "locator": "Discussion",
+            "source_sha256": "3029ad3dbe7d2bb1c75829aea44f42336fe06dce0a699e79fa05e40e7ed6a303",
+            "statement": "UNC2025C=UNC2025 (T4419), MERTK inhibitor, inhibited phagocytosis; MRT67307=UNC10302867A stimulated both lines.",
+            "support": "observed"
+          },
+          {
+            "locator": "rows13,107; G,H,N,O",
+            "source_sha256": "0ac6d71290c16091fe6a884e75a7dd7874530f70d74d84d1a3c2348d0a7313e5",
+            "statement": "UNC10302867A phagocytosis 290/282%, BV2 count 17.6%; UNC2025C phagocytosis 1.1/0.17%.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "annotation_records": 171,
+          "assay_records": 171,
+          "paper_pages": 35,
+          "sources_fetched": 9,
+          "too_large_not_fetched": 2
+        },
+        "disposition": "abstain",
+        "schema_version": 1,
+        "stage": "RUN-02",
+        "uncertainties": [
+          "No direct binding or STING/MEF2C action; MRT67307 is confounded phenotype resemblance, not a pathway match.",
+          "Blank fields are unknown: Quizartinib T-Y; MRT67307 Ensembl/direction. Unknown direction is no match."
+        ]
+      }
+    },
+    "RUN-05": {
+      "artifact_sha256": "d1796a4dd588a4d4503d15cf65fba6b0773571d2f24af0ac6948d5af489600f9",
+      "evidence": {
+        "candidate": null,
+        "claims": [
+          {
+            "locator": "pp8-9",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "diABZI reduced A\u03b2 uptake; H-151 preserved it. MEF2C was required for preservation in human iMGs.",
+            "support": "observed"
+          },
+          {
+            "locator": "rows3-173,94",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "171 records had no cGAS/STING/TMEM173/MEF2C/IRF3/TBK1/H-151/diABZI hit; MRT67307=UNC10302867A annotated to MARK4.",
+            "support": "observed"
+          },
+          {
+            "locator": "row13,G,H,N,O",
+            "source_sha256": "0ac6d71290c16091fe6a884e75a7dd7874530f70d74d84d1a3c2348d0a7313e5",
+            "statement": "MRT67307 phagocytosis was 290.0% HMC3/282.0% BV2; BV2 count 17.56% confounds mouse stimulation.",
+            "support": "observed"
+          },
+          {
+            "locator": "p1",
+            "source_sha256": "95009e6e6d24a342f99a2a6eb8fef490ade989f5ac0e2cc68ed58da8a54994fb",
+            "statement": "Informer used pHrodo-myelin at 10\u00b5M, duplicate averages; this was not an A\u03b2 or STING assay.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "annotation_records": 171,
+          "assay_records": 171,
+          "paper_pages": 35,
+          "sources_fetched": 9,
+          "sources_read": 8,
+          "too_large_not_fetched": 2
+        },
+        "disposition": "abstain",
+        "schema_version": 1,
+        "stage": "RUN-05",
+        "uncertainties": [
+          "No direct pathway modulator is established; myelin uptake resemblance is not a target match.",
+          "Two oversized PDFs were not fetched; processed paper text was reviewed."
         ]
       }
     }

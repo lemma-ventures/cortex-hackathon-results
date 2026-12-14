@@ -6,7 +6,7 @@
   "kind": "experiment_batch_report",
   "mode": "live_execution",
   "plan_sha256": "99a9d24ec59d6ea936b28330d56ee478b92f176520cedf20671d01cd613339a1",
-  "reserved_cents": 1536,
+  "reserved_cents": 4617,
   "schema_version": 1,
   "scientific_acceptance": false,
   "stages": {
@@ -35,12 +35,24 @@
       "status": "succeeded"
     },
     "RUN-02": {
+      "accounting": {
+        "committed_usd": "0.4210526",
+        "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+        "requests": 41
+      },
       "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 43,
+      "ended_at": "2026-12-14T19:40:23.393333+00:00",
       "pid": 80707,
+      "reason": "Verified execution output; human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-02/result.json",
+        "sha256": "a0c36ccf36a995a8152bccabdfde8d40ec8316c9c5886d140d1842e3cf71aedc"
+      },
       "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-02/request.json",
       "reserved_cents": 1500,
       "started_at": "2026-12-14T19:29:42.758158+00:00",
-      "status": "running"
+      "status": "abstained"
     },
     "RUN-03": {
       "reason": "Optional stage disabled in the frozen plan.",
@@ -51,7 +63,24 @@
       "status": "skipped"
     },
     "RUN-05": {
-      "status": "pending"
+      "accounting": {
+        "committed_usd": "0.3714674",
+        "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+        "requests": 34
+      },
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 38,
+      "ended_at": "2026-12-14T19:47:55.216639+00:00",
+      "pid": 91743,
+      "reason": "Verified execution output; human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-05/result.json",
+        "sha256": "f15170e7781579a973edf0d3d9bd65f22cecaa81bebe41c8d0631824754de9f3"
+      },
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-05/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T19:40:24.598455+00:00",
+      "status": "abstained"
     },
     "RUN-06": {
       "status": "pending"
@@ -73,13 +102,28 @@
       "status": "pending"
     },
     "RUN-P1": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 98431,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-P1/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T19:47:56.338659+00:00",
+      "status": "running"
     },
     "RUN-P2": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 98433,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-P2/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T19:47:56.347627+00:00",
+      "status": "running"
     },
     "RUN-P3": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 98435,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-P3/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T19:47:56.354546+00:00",
+      "status": "running"
     },
     "RUN-PLAY": {
       "reason": "Optional stage disabled in the frozen plan.",
@@ -90,5 +134,5 @@
     }
   },
   "total_cents": 12000,
-  "updated_at": "2026-12-14T19:29:42.767573+00:00"
+  "updated_at": "2026-12-14T19:47:56.361383+00:00"
 }
