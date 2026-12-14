@@ -1,0 +1,235 @@
+{
+  "annotations": {
+    "internal.openshell.ai/auth-epoch": "1",
+    "internal.openshell.ai/gateway-token-id": "2d92626f-7997-9f0c-ff2f-fe56b69946f1",
+    "internal.openshell.ai/isolation-backend": "openshell-sandbox",
+    "internal.openshell.ai/previous-gateway-token-id": "8af5b07b-2d8d-4236-bde4-a0a0d94bb4b7",
+    "internal.openshell.ai/refresh-issued-at": "1797272302",
+    "internal.openshell.ai/refresh-replay-until": "1797272332",
+    "internal.openshell.ai/refresh-request-hash": "b24dc91f237601c678a5eaeedddec3e8877943914cf512ec8720d82a6384fbb0",
+    "internal.openshell.ai/refresh-rotation-id": "32fee925-17ff-44c7-9135-62a9f7e2bfd9",
+    "internal.openshell.ai/runtime-generation": "a5ac5bbe-804e-49a1-a844-522bca7a683b"
+  },
+  "conditions": [
+    {
+      "last_transition_time": "",
+      "message": "Supervisor session connected",
+      "reason": "DependenciesReady",
+      "status": "True",
+      "type": "Ready"
+    },
+    {
+      "last_transition_time": "",
+      "message": "",
+      "reason": "ConfigurationAccepted",
+      "status": "True",
+      "type": "ConfigurationReady"
+    }
+  ],
+  "configuration_admission": {
+    "config_revision": 4504405731293653809,
+    "error": "",
+    "policy_hash": "d0d995f87d121bd214d7249d6d305283269ef4f90cfbc3339b4678162b1549dd",
+    "policy_version": 2,
+    "provider_env_revision": 12662841574233741587,
+    "state": "accepted"
+  },
+  "created_at": "2026-12-14 18:18:21",
+  "created_from_workload_template": null,
+  "current_policy_version": 2,
+  "endpoint_statuses": [
+    {
+      "endpoint_id": "endpoint:v1:9c4aef9ec98c24dcb2fb0b0c588d202ff33ce6ba512b93128845e642e7b74f05",
+      "host": "irods.cortex.lemma.ventures",
+      "last_failure": null,
+      "last_reported_at": "",
+      "last_result": "NoObservedExchange",
+      "path": "/mcp",
+      "ports": [
+        443
+      ]
+    }
+  ],
+  "exit_code": null,
+  "host_key_fingerprint": "SHA256:XGPeSdEzQTRJSBfoJjpjcFTjgJc/br45eGe0ipIUHYA",
+  "id": "5b30c006-6dd3-4cb0-8c34-9977fb387652",
+  "labels": {
+    "scripps-overnight": "4c537553454d"
+  },
+  "last_token_grant_failure": null,
+  "main_process_instance_id": "9e8afe39-7876-45e8-b107-2d2056a69053",
+  "main_process_started_at_ms": 1797272302397,
+  "name": "sr-29b62ee384c4",
+  "next_restart_at_ms": 0,
+  "phase": "Ready",
+  "policy": {
+    "filesystem_policy": {
+      "include_workdir": true,
+      "read_only": [
+        "/bin",
+        "/usr",
+        "/lib",
+        "/etc",
+        "/proc",
+        "/dev/urandom",
+        "/tmp",
+        "/var/log"
+      ],
+      "read_write": [
+        "/dev/null"
+      ]
+    },
+    "landlock": {
+      "compatibility": "hard_requirement"
+    },
+    "network_middlewares": {
+      "captain-shield": {
+        "endpoints": {
+          "include": [
+            "openrouter.ai"
+          ]
+        },
+        "middleware": "captain-shield",
+        "name": "captain-shield",
+        "on_error": "fail_closed"
+      }
+    },
+    "network_policies": {
+      "_provider_scripps_exp01b_lane": {
+        "binaries": [
+          {
+            "path": "/usr/local/bin/opencode"
+          }
+        ],
+        "endpoints": [
+          {
+            "enforcement": "enforce",
+            "host": "openrouter.ai",
+            "port": 443,
+            "protocol": "rest",
+            "rules": [
+              {
+                "allow": {
+                  "method": "POST",
+                  "path": "/api/v1/chat/completions"
+                }
+              }
+            ]
+          }
+        ],
+        "name": "_provider_scripps_exp01b_lane"
+      },
+      "irods_mcp": {
+        "binaries": [
+          {
+            "path": "/usr/local/bin/opencode"
+          }
+        ],
+        "endpoints": [
+          {
+            "enforcement": "enforce",
+            "host": "irods.cortex.lemma.ventures",
+            "mcp": {
+              "max_body_bytes": 1572864,
+              "strict_tool_names": true,
+              "versions": [
+                "2025-03-26",
+                "2025-06-18"
+              ]
+            },
+            "path": "/mcp",
+            "port": 443,
+            "protocol": "mcp",
+            "rules": [
+              {
+                "allow": {
+                  "method": "initialize"
+                }
+              },
+              {
+                "allow": {
+                  "method": "notifications/initialized"
+                }
+              },
+              {
+                "allow": {
+                  "method": "ping"
+                }
+              },
+              {
+                "allow": {
+                  "method": "tools/list"
+                }
+              },
+              {
+                "allow": {
+                  "method": "tools/call",
+                  "tool": {
+                    "any": [
+                      "find_datasets",
+                      "list_collection",
+                      "fetch_object",
+                      "publish_result"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "name": "irods-mcp"
+      },
+      "model_lane": {
+        "binaries": [
+          {
+            "path": "/usr/local/bin/opencode"
+          }
+        ],
+        "endpoints": [
+          {
+            "enforcement": "enforce",
+            "host": "openrouter.ai",
+            "port": 443,
+            "protocol": "rest",
+            "rules": [
+              {
+                "allow": {
+                  "method": "POST",
+                  "path": "/api/v1/chat/completions"
+                }
+              }
+            ]
+          }
+        ],
+        "name": "model-lane-openrouter-kimi-fireworks"
+      }
+    },
+    "process": {
+      "run_as_group": "1000",
+      "run_as_user": "1000"
+    },
+    "version": 1
+  },
+  "policy_source": "sandbox",
+  "provisioning": {
+    "admission_start_time": "2026-12-14T18:18:22.335Z",
+    "attempt_id": "9cea8197-4988-4fb0-bb87-8a63e9ade281",
+    "cleanup_completed_time": null,
+    "cleanup_error": "",
+    "cleanup_retry_time": null,
+    "configuration_change_id": "34b85a5308c83c04d411277a71ae4a7932844e7845224aae790015cb5cbf3795",
+    "configuration_change_time": "2026-12-14T18:18:22.343Z",
+    "deadline": null,
+    "driver_operation_id": "b4c40d3c-3152-41c3-8ddc-8b20a58c836b",
+    "driver_operation_pending": false,
+    "first_rejection_time": null,
+    "phase": "ready",
+    "preparation_deadline": "2026-12-14T18:48:21.669Z",
+    "timeout_time": null
+  },
+  "resource_version": 13,
+  "restart_count": 0,
+  "restart_policy": "never",
+  "revision": 2,
+  "workspace": "default"
+}

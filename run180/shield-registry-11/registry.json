@@ -1,0 +1,50 @@
+{
+  "deadline": 1797281610.0,
+  "entries": {
+    "2e0508fe-2901-4456-8717-62240faaf6c0": {
+      "active": false,
+      "cents": 34,
+      "deadline": 1797272838.323748,
+      "requests": 120,
+      "stage": "RUN-01"
+    },
+    "30e88563-fa99-40fe-b9e2-e49003463be9": {
+      "active": true,
+      "cents": 1500,
+      "deadline": 1797274099.219214,
+      "requests": 120,
+      "stage": "RUN-P1"
+    },
+    "3ccdce41-40f9-420c-8cfb-5cf4959108ae": {
+      "active": false,
+      "cents": 39,
+      "deadline": 1797273196.918473,
+      "requests": 120,
+      "stage": "RUN-02"
+    },
+    "5b30c006-6dd3-4cb0-8c34-9977fb387652": {
+      "active": true,
+      "cents": 1500,
+      "deadline": 1797274099.229861,
+      "requests": 120,
+      "stage": "RUN-P2"
+    },
+    "6bc91a6b-b55d-4bbf-b31c-0a8d16ae9a50": {
+      "active": true,
+      "cents": 1500,
+      "deadline": 1797274099.237786,
+      "requests": 120,
+      "stage": "RUN-P3"
+    },
+    "b2de0f6e-9bca-4d51-81d7-207e08ea99b6": {
+      "active": false,
+      "cents": 31,
+      "deadline": 1797273627.926089,
+      "requests": 120,
+      "stage": "RUN-05"
+    }
+  },
+  "plan_sha256": "4c537553454df5d36e40996c8d34e7a8b8c6f90495d73363a01b5049104ea006",
+  "schema_version": 1,
+  "total_cents": 12000
+}

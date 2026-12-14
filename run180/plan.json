@@ -7,7 +7,7 @@
     ],
     "deadline": "2026-12-14T13:00:00-08:00",
     "max_parallel": 3,
-    "reference": "Martyn, chat 2026-12-14: 'Raise to $120' (14:55Z) and 'yes, run batch 8' (17:00Z); collections, route and raised per-stage limits per Romain https://github.com/lemma-ventures/scripps-private/issues/17#issuecomment-7696714240 and #issuecomment-7697235806",
+    "reference": "Martyn, chat 2026-12-14: 'done, launch it' (17:5xZ), 'Proper fix' (17:48Z), reasoning effort high (17:27Z), $120 ceiling (14:55Z); hosts entry added by Martyn; per Romain https://github.com/lemma-ventures/scripps-private/issues/17#issuecomment-7696714240",
     "total_cents": 12000
   },
   "cleanup_seconds": 360,
@@ -15,15 +15,15 @@
   "gates": {
     "renderer-qualified": {
       "accepted_by": "Martyn",
-      "path": "/Users/martynharler/repos/lemma/run180/private/qualification/qualification.json",
-      "reference": "chat 2026-12-14: Martyn 'yes, run batch 8' (same receipt, batch 8 at 9da3f591)",
-      "sha256": "1095f1fa186cfdddd214002b1430efb33406f4ffe81370284a249d5faf4c67ec"
+      "path": "/Users/martynharler/repos/lemma/run180/private/qualification-loopback/qualification.json",
+      "reference": "chat 2026-12-14: Martyn 'done, launch it'; receipt from the 17:39Z qualify; batch 9 at ad647540 (cap 6144, effort high, split bind/dial)",
+      "sha256": "ac634d83001b2abfd24237275a16eb027ba65fb421361aae57b706882890d9c6"
     },
     "runtime-qualification": {
       "accepted_by": "Martyn",
-      "path": "/Users/martynharler/repos/lemma/run180/private/qualification/qualification.json",
-      "reference": "chat 2026-12-14: Martyn 'yes, run batch 8' (same receipt, batch 8 at 9da3f591)",
-      "sha256": "1095f1fa186cfdddd214002b1430efb33406f4ffe81370284a249d5faf4c67ec"
+      "path": "/Users/martynharler/repos/lemma/run180/private/qualification-loopback/qualification.json",
+      "reference": "chat 2026-12-14: Martyn 'done, launch it'; receipt from the 17:39Z qualify; batch 9 at ad647540 (cap 6144, effort high, split bind/dial)",
+      "sha256": "ac634d83001b2abfd24237275a16eb027ba65fb421361aae57b706882890d9c6"
     }
   },
   "kind": "scripps_experiment_batch",
@@ -52,7 +52,7 @@
     },
     {
       "path": "/Users/martynharler/.config/openshell/gateway.d/captain-shield.toml",
-      "sha256": "16241ab3e028f1c91508127d7c3cad4cdf93a6fca510031565f9d6aa33dba409"
+      "sha256": "c9494890097d67c195b705fce217d6b646a4b2a83b846137b40f2ccd1a3d4295"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/private/agent.json",
@@ -112,7 +112,7 @@
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/publishing.md",
-      "sha256": "03341987f272446758062d8aaf725711ea6c2cd6aecdbd479ad0d83882670ec1"
+      "sha256": "6e62d2c6ccf025449c8df10c41b9a076f557140ed16e83cfa787bdf821bb3c5a"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/__init__.py",
@@ -140,7 +140,7 @@
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py",
-      "sha256": "04f47639386f430a6d2e4f8723e87af43a3af8d3f2c63ff9a66f855bb4e155c6"
+      "sha256": "537b2d0efd8d4a22a0e8b75264a1c4088db7180fad452ffb55d9f356044e1bbf"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/plan.py",
@@ -160,11 +160,11 @@
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/shield.py",
-      "sha256": "35ee6194099d0be1b18a4d0cecd406d2501c73e2a64057c114884509cb6191bf"
+      "sha256": "bf48cfa8b99f544087b4683814b9e11632bd439054be4f38a9295d6f26268c47"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/run_experiment.py",
-      "sha256": "2f73553ef49ccd7c8e5d9722fae0dea30885e8b7d2b8880950b63948513ecb2b"
+      "sha256": "401bec0ebbfe3a7decbca1175224211cb63656888a816bfb2aa30602f2c11e80"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-host/infra/irods/mcp/openshell/model/lanes/openrouter-kimi-fireworks.json",
@@ -186,7 +186,7 @@
     "gateway_id": "openshell",
     "gateway_registration": {
       "path": "/Users/martynharler/.config/openshell/gateway.d/captain-shield.toml",
-      "sha256": "16241ab3e028f1c91508127d7c3cad4cdf93a6fca510031565f9d6aa33dba409"
+      "sha256": "c9494890097d67c195b705fce217d6b646a4b2a83b846137b40f2ccd1a3d4295"
     },
     "host_tools_dir": "/Users/martynharler/repos/lemma/run180/scripps-host",
     "input_manifests": {
@@ -198,9 +198,10 @@
       "sha256": "d2835ad03fd7ab7110d1f9e5b4dd15fb9268f236fac2740020473a8d316c853e"
     },
     "python": "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
-    "shield_host": "192.168.7.51",
+    "shield_bind": "127.0.0.1",
+    "shield_host": "host.docker.internal",
     "shield_port": 18901,
-    "shield_registry": "/Users/martynharler/repos/lemma/run180/private/shield-registry-8",
+    "shield_registry": "/Users/martynharler/repos/lemma/run180/private/shield-registry-11",
     "shield_state": "/Users/martynharler/.captaincode/shield-openshell"
   },
   "schema_version": 1,

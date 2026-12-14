@@ -1,0 +1,13 @@
+E1214 09:31:38.688552 143143290 add_port.cc:83] Failed to add port to server: No address added out of total 1 resolved for '192.168.7.51:18901' (Error in bind for address '[::ffff:192.168.7.51]:18901': Can't assign requested address)
+Traceback (most recent call last):
+  File "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/shield.py", line 321, in <module>
+    main()
+  File "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/shield.py", line 308, in main
+    if not server.add_secure_port(f'{args.host}:{args.port}', credentials):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/martynharler/.captaincode/shield-openshell/venv/lib/python3.12/site-packages/grpc/_server.py", line 1471, in add_secure_port
+    return _common.validate_port_binding_result(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/martynharler/.captaincode/shield-openshell/venv/lib/python3.12/site-packages/grpc/_common.py", line 179, in validate_port_binding_result
+    raise RuntimeError(_ERROR_MESSAGE_PORT_BINDING_FAILED % address)
+RuntimeError: Failed to bind to address 192.168.7.51:18901; set GRPC_VERBOSITY=debug environment variable to see detailed error message.

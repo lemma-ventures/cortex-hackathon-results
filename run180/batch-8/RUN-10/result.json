@@ -1,0 +1,17 @@
+{
+  "artifacts": [
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-8/RUN-10/findings.json",
+      "sha256": "5811189075e475eb96f55d2437390385e85f83d64068cd042e34621df4ef4ef9"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-8/RUN-10/findings.html",
+      "sha256": "3c9de1edfbb2648ed8855a690225f7728d1a96a751c0b172b30f1bf1854b2695"
+    }
+  ],
+  "cleanup_ok": true,
+  "request_sha256": "a277c456460dd7b0edc99761673340a89b9bb4aa77b1f70f2fe4efacbcc92b85",
+  "schema_version": 1,
+  "stage": "RUN-10",
+  "status": "succeeded"
+}

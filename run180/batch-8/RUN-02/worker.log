@@ -1,0 +1,11 @@
+native adapter failed: ValueError: agent did not publish a complete result bundle
+Traceback (most recent call last):
+  File "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py", line 565, in main
+    return execute(request)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py", line 511, in execute
+    artifacts, evidence = read_bundle(client, issued['id'], directory)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py", line 225, in read_bundle
+    raise ValueError('agent did not publish a complete result bundle')
+ValueError: agent did not publish a complete result bundle

@@ -1,0 +1,214 @@
+{
+  "benchmark_scored": false,
+  "independently_accepted": false,
+  "kind": "exploratory_findings",
+  "limitations": [
+    "Exploratory matches; no predefined reference answers or benchmark score.",
+    "Data gaps and unsuccessful agents are not evidence of absence.",
+    "No claim of team superiority without a matched single-agent baseline.",
+    "Scientific and disclosure review are pending."
+  ],
+  "missing_or_failed": {
+    "RUN-06": {
+      "status": "pending"
+    },
+    "RUN-07": {
+      "status": "pending"
+    },
+    "RUN-08": {
+      "status": "pending"
+    },
+    "RUN-10": {
+      "status": "pending"
+    },
+    "RUN-FIG": {
+      "status": "pending"
+    },
+    "RUN-P1": {
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 78354,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P1/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T18:18:19.219497+00:00",
+      "status": "running"
+    },
+    "RUN-P2": {
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 78357,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P2/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T18:18:19.230046+00:00",
+      "status": "running"
+    },
+    "RUN-P3": {
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 78359,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-P3/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T18:18:19.237979+00:00",
+      "status": "running"
+    },
+    "RUN-REP": {
+      "status": "pending"
+    }
+  },
+  "mode": "live_execution",
+  "reports": {
+    "RUN-01": {
+      "artifact_sha256": "5a114531b39fc9e2c77fe68951d031d3e5f9de152951b92bf9f4ad7779152997",
+      "evidence": {
+        "candidate": {
+          "action": "inhibition",
+          "compound_id": "H-151",
+          "compound_name": "H-151",
+          "support": "observed",
+          "target": "STING"
+        },
+        "claims": [
+          {
+            "locator": "PDF p.6 Fig.3; p.13 Methods",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "Aged 5xFAD mice given H-151 (15 mg/kg i.p., 3x/week, 4 months) improved object-location memory and had smaller/less hippocampal Abeta plaque area.",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF p.8; p.27 Extended Data Fig.8k-m; p.17",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "Mouse SIM-A9 microglia: diABZI reduced Abeta uptake; H-151 preserved it (10 uM H-151 2 h, then 10 uM diABZI 72 h; 1 uM FITC-Abeta1-42 6 h).",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF pp.9-10 Fig.5m; p.18 Methods",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "Human iPSC microglia (10 uM H-151 6 h, then 0.2 uM diABZI overnight): H-151 preserved Abeta uptake in WT but not isogenic MEF2C-knockout cells.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "informer_annotation_rows": 174,
+          "lee_pages": 35,
+          "match": "H-151 from Lee2026 only",
+          "papers_read": 2
+        },
+        "disposition": "result",
+        "schema_version": 1,
+        "stage": "RUN-01",
+        "uncertainties": [
+          "Human efficacy untested; systemic H-151 does not prove microglia-autonomous mouse effects (Lee PDF p.11).",
+          "No H-151/STING/cGAS/MEF2 entry in AD Informer Set Table 1/annotation; no cross-source match."
+        ]
+      }
+    },
+    "RUN-02": {
+      "artifact_sha256": "5f5fee128bc633066bd9e151f26a6b173574ea36ff3f449752b36d107d26fa5c",
+      "evidence": {
+        "candidate": {
+          "shortlist": [
+            {
+              "action": "predicted antagonism; association",
+              "compound_id": "UNC10220544A/T6269",
+              "compound_name": "Bemcentinib (BGB324)",
+              "support": "inferred",
+              "target": "AXL"
+            },
+            {
+              "action": "BV2 phagocytosis stimulation",
+              "compound_id": "UNC10303096A/FP3_AN2AVEX-73",
+              "compound_name": "AN2/AVex-73 HCl (Blarcamesine)",
+              "support": "inferred",
+              "target": "SIG-1R/CHRM2"
+            }
+          ]
+        },
+        "claims": [
+          {
+            "locator": "rows 3-173; row 14",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "No H-151/diABZI/cGAS/MB21D1/STING/TMEM173/MEF2C/TBK1/IRF3 row. Bemcentinib is AXL-annotated but cytotoxic and phagocytosis-inhibitory at 10 uM.",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF p.4",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "Axl is an age/Abeta synergy gene; this association does not test or validate AXL inhibition.",
+            "support": "observed"
+          },
+          {
+            "locator": "sheet 1, row 73, N-O",
+            "source_sha256": "0ac6d71290c16091fe6a884e75a7dd7874530f70d74d84d1a3c2348d0a7313e5",
+            "statement": "Blarcamesine gave BV2 myelin phagocytosis 256.6% and HMC3 111.9% of control at 10 uM: phenotype resemblance only.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "annotation_rows": 171,
+          "direction_unknown/NA/blank": "26/12/85",
+          "large_pdfs": "unavailable"
+        },
+        "disposition": "result",
+        "schema_version": 1,
+        "stage": "RUN-02",
+        "uncertainties": [
+          "No direct binding or cGAS-STING action; unknown direction is not confirmation.",
+          "Myelin uptake in immortalized cells is not Abeta clearance."
+        ]
+      }
+    },
+    "RUN-05": {
+      "artifact_sha256": "2127b726ff482eeea6e4ce32aa791d3f6a2f296486ee5facd416448609038e3d",
+      "evidence": {
+        "candidate": {
+          "shortlist": [
+            {
+              "action": "predicted antagonist; phagocytosis inhibitor",
+              "compound_id": "UNC10220544A/T6269",
+              "compound_name": "Bemcentinib",
+              "support": "inferred",
+              "target": "AXL"
+            }
+          ]
+        },
+        "claims": [
+          {
+            "locator": "PDF p.4, Fig.2c",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "Axl is an age\u00d7A\u03b2 synergistic gene, not an AXL-inhibition test.",
+            "support": "observed"
+          },
+          {
+            "locator": "sheet 1, rows 3-173",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "No H-151/diABZI/cGAS/STING/MEF2C/TBK1/IRF3 row among 171; bemcentinib is AXL-annotated, with predicted antagonism and toxicity/inhibition flags.",
+            "support": "observed"
+          },
+          {
+            "locator": "sheet 1, rows 16,73, N-O",
+            "source_sha256": "0ac6d71290c16091fe6a884e75a7dd7874530f70d74d84d1a3c2348d0a7313e5",
+            "statement": "At 10uM, bemcentinib phagocytosis was 0.809%/0% and blarcamesine 111.88%/256.56% (HMC3/BV2).",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF p.1",
+            "source_sha256": "95009e6e6d24a342f99a2a6eb8fef490ade989f5ac0e2cc68ed58da8a54994fb",
+            "statement": "Myelin assay: 10uM,48h,two-point averages; not A\u03b2 clearance.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "annotation_rows": 171,
+          "assay_rows": 171,
+          "large_pdfs": "processed text used",
+          "paper_pages": 34
+        },
+        "disposition": "result",
+        "schema_version": 1,
+        "stage": "RUN-05",
+        "uncertainties": [
+          "No direct cGAS-STING-MEF2C compound; blarcamesine is phenotype-only.",
+          "Names unverified outside approved sources."
+        ]
+      }
+    }
+  },
+  "schema_version": 1
+}

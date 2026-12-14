@@ -1,0 +1,39 @@
+{
+  "agent_image": "127.0.0.1:5001/scripps-discovery@sha256:5846af66aea62738dcd9b414fff0f4a368d798adb82f1e94e751c335d932d5fe",
+  "captain_revision": "a6c517c910098c4b84e7813be9dd7b7cba6bc74d",
+  "checked_at": 1797269987.3259,
+  "cleanup": {
+    "committed_cents": null,
+    "ok": true,
+    "sandbox": "sr-6b1ac72e6149",
+    "token_values_recorded": false
+  },
+  "collections": {
+    "inputs/informer-set": {
+      "fetchable": 20,
+      "too_large": 0
+    },
+    "inputs/lee2026": {
+      "fetchable": 3,
+      "too_large": 2
+    }
+  },
+  "host_revision": "5358deb75852541e66b883b609cf121c9b0d5594",
+  "input_manifest_sha256": "9efa7a9b6add41177e6f01aff05997a0aa5bb51b54e6c6395035863919bebbc3",
+  "kind": "runtime_qualification",
+  "lane": "openrouter-kimi-fireworks",
+  "model_call": false,
+  "not_covered": [
+    "a model request through the batch Shield multiplexer",
+    "parallel admissions under one registry"
+  ],
+  "openshell": "openshell 0.1.12",
+  "plan_sha256_at_check": "b8025d2974a3215f5c377e14e32d6c234f98ec70af60b70636fb1ae24ab84590",
+  "schema_version": 1,
+  "science_runtime": {
+    "pypdf": "7.3.1",
+    "rdkit": "2026.09.3",
+    "synthetic_inchi_key": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+    "synthetic_svg_sha256": "b080ea37c752d0a770d254fc5ba8f7a38c37d4f36eff993a7c3c4d7aeca05eac"
+  }
+}
