@@ -2,7 +2,7 @@
   "cleanup_failed": false,
   "plan_sha256": "99a9d24ec59d6ea936b28330d56ee478b92f176520cedf20671d01cd613339a1",
   "rehearsal": false,
-  "reserved_cents": 1959,
+  "reserved_cents": 2001,
   "schema_version": 1,
   "stages": {
     "RUN-00": {
@@ -78,12 +78,24 @@
       "status": "abstained"
     },
     "RUN-06": {
+      "accounting": {
+        "committed_usd": "0.410365725",
+        "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+        "requests": 26
+      },
       "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 42,
+      "ended_at": "2026-12-14T20:08:20.712300+00:00",
       "pid": 9223,
+      "reason": "Verified execution output; its sources did not cover part of the question, see uncertainties. Human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-06/result.json",
+        "sha256": "33d503cdc1c2c9c8b864556b6b343ee24f7349746ca2e93c0453739cb3f02c6b"
+      },
       "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-06/request.json",
       "reserved_cents": 1500,
       "started_at": "2026-12-14T19:59:41.754802+00:00",
-      "status": "running"
+      "status": "succeeded"
     },
     "RUN-07": {
       "accounting": {
@@ -106,7 +118,12 @@
       "status": "abstained"
     },
     "RUN-08": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 17041,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-08/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T20:08:22.012979+00:00",
+      "status": "running"
     },
     "RUN-09": {
       "reason": "Optional stage disabled in the frozen plan.",
@@ -187,5 +204,5 @@
     }
   },
   "started_at": "2026-12-14T19:22:45.652087+00:00",
-  "updated_at": "2026-12-14T20:07:19.225941+00:00"
+  "updated_at": "2026-12-14T20:08:22.023806+00:00"
 }

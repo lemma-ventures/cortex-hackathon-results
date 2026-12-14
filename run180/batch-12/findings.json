@@ -9,16 +9,13 @@
     "Scientific and disclosure review are pending."
   ],
   "missing_or_failed": {
-    "RUN-06": {
-      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
-      "pid": 9223,
-      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-06/request.json",
-      "reserved_cents": 1500,
-      "started_at": "2026-12-14T19:59:41.754802+00:00",
-      "status": "running"
-    },
     "RUN-08": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 17041,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-08/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T20:08:22.012979+00:00",
+      "status": "running"
     },
     "RUN-10": {
       "status": "pending"
@@ -172,6 +169,59 @@
         "uncertainties": [
           "No direct pathway modulator is established; myelin uptake resemblance is not a target match.",
           "Two oversized PDFs were not fetched; processed paper text was reviewed."
+        ]
+      }
+    },
+    "RUN-06": {
+      "artifact_sha256": "9eed84873a423db46e935b3f2b5e6d909ffcfc2bb2c130e1a1f084f5631a53e1",
+      "evidence": {
+        "candidate": {
+          "shortlist": [
+            {
+              "action": "inhibitor",
+              "compound_id": "InvivoGen inh-h151",
+              "compound_name": "H-151",
+              "support": "qualified preclinical match",
+              "target": "STING (TMEM173)"
+            }
+          ]
+        },
+        "claims": [
+          {
+            "locator": "rows 3-173, cols C,F,AB",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "Accept abstention: no H-151 or STING/TMEM173 entry among 171 records; identity is unmatched.",
+            "submission_id": "fe1b18d6814fb72f",
+            "support": "inferred"
+          },
+          {
+            "locator": "PDF pp.6,9,13; Figs.3,5m",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "Qualify H-151: inh-h151; OLM/plaque benefits and MEF2C-dependent human iMG amyloid uptake are reported.",
+            "submission_id": "16a01590d47349f2",
+            "support": "observed"
+          },
+          {
+            "locator": "rows 3-173; row14 N,T-V,X",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "Accept abstention: no STING entry; bemcentinib is AXL 14 nM but flags cytotoxicity/phagocytosis inhibition.",
+            "submission_id": "6236a9115662e5f0",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "abstentions_accepted": 2,
+          "missing": 0,
+          "proposals": 3,
+          "qualified": 1,
+          "reviewed": 3,
+          "sources_fetched": 7
+        },
+        "disposition": "limited",
+        "schema_version": 1,
+        "stage": "RUN-06",
+        "uncertainties": [
+          "H-151 structure/stereochemistry, direct binding, potency/selectivity and exposure are absent; no Informer identity match."
         ]
       }
     },
