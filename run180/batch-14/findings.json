@@ -9,16 +9,13 @@
     "Scientific and disclosure review are pending."
   ],
   "missing_or_failed": {
-    "RUN-02": {
-      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
-      "pid": 75291,
-      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-02/request.json",
-      "reserved_cents": 1500,
-      "started_at": "2026-12-14T23:21:53.790670+00:00",
-      "status": "running"
-    },
     "RUN-05": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 81422,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-05/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T23:28:32.932438+00:00",
+      "status": "running"
     },
     "RUN-06": {
       "status": "pending"
@@ -97,6 +94,53 @@
         "stage": "RUN-01",
         "uncertainties": [
           "Systemic H-151; small human cohort; 5xFAD lacks tau. Informer: single-dose, limited selectivity."
+        ]
+      }
+    },
+    "RUN-02": {
+      "artifact_sha256": "7507e690e27873b60f8e83edf1cb6b6c597b9b090cca9b3e6b3bb90d6827c6ab",
+      "evidence": {
+        "candidate": {
+          "action": "unknown",
+          "compound_id": "UNC10302867A",
+          "compound_name": "MRT67307",
+          "support": "observed",
+          "target": "MARK4"
+        },
+        "claims": [
+          {
+            "locator": "PDF pp.6-10",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 STING inhibition improved aged 5xFAD phenotypes and preserved MEF2-dependent A\u03b2 uptake; diABZI had opposite uptake effects.",
+            "support": "observed"
+          },
+          {
+            "locator": "Annotation rows 3-173",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "No Informer record targets STING/TMEM173, cGAS/MB21D1, TBK1, IRF3 or MEF2A/C; H-151/diABZI are absent.",
+            "support": "observed"
+          },
+          {
+            "locator": "Assay rows 13,107,133",
+            "source_sha256": "0ac6d71290c16091fe6a884e75a7dd7874530f70d74d84d1a3c2348d0a7313e5",
+            "statement": "At 10 \u00b5M: MRT67307 gave 290% HMC3/282% BV2 phagocytosis (BV2 cells 17.6%); TBOPP 146.9%/408%; UNC2025 inhibited both amid cytotoxicity.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "both_species_stimulators": 1,
+          "direct_target_records": 0,
+          "human_noncytotoxic_stimulators": 4,
+          "informer_compounds": 171,
+          "informer_targets": 98,
+          "paper_pages": 35,
+          "sources_cited": 3
+        },
+        "disposition": "limited",
+        "schema_version": 1,
+        "stage": "RUN-02",
+        "uncertainties": [
+          "No direct target/binding match. MRT67307 action, Ensembl and direction are blank; BV2 is cytotoxicity-confounded. TBOPP antagonism is only predicted; HMC3 is below >150%. Myelin phagocytosis is not A\u03b2 uptake."
         ]
       }
     }
