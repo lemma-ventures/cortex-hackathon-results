@@ -1,0 +1,48 @@
+{
+  "accounting": {
+    "committed_usd": "0.2303364",
+    "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+    "requests": 25
+  },
+  "agent_exit": 0,
+  "artifacts": [
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-06/outputs/envelope.json",
+      "sha256": "eeb091d466f08ddcfe15238524735ad453d5ffc335170c491d71e119c7612afb"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-06/outputs/evidence.json",
+      "sha256": "9a7338e4a3ecc6598815eb8ba32f14a7fc02be22e100e132aac92f29ce0c640c"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-06/outputs/manifest.json",
+      "sha256": "02214162d2f1f5d2013589f0ab30473bed8c15db028127309f28b0f11e764d2f"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-06/transcript.jsonl",
+      "sha256": "400ff80f4f30676fe0201665df6f65dca4c66e72f4ce26e444b968cdf8ed9890"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-06/shield-audit.jsonl",
+      "sha256": "a1381362649084531b13f6ecab99cc823766d594012198e46597b72ec006ae36"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-06/effective-policy.json",
+      "sha256": "a11e01d3a2e1e3d2a4060b5e4956b8085642bb2581ad5eabe3be57811d2482f1"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-06/cleanup.json",
+      "sha256": "c2b133950ef1222b52b64d4f60ac94830d20a725339e36b50ddd665359db7d07"
+    }
+  ],
+  "blinded_packet_id": "tk7fcd8ce81f62189c",
+  "bundle_verified": true,
+  "capture_note": "Worker transcript and Shield audit; not a full server MCP replay.",
+  "cleanup_ok": true,
+  "request_sha256": "dc7b9c93ae2daaa11f738fd59126c27f0573806da5a72bf52d82e1a7652b699e",
+  "result_token_id": "tk222fa1f88f47cebf",
+  "schema_version": 1,
+  "stage": "RUN-06",
+  "status": "succeeded",
+  "token_exposure": "The agent could read its session token through bash. It was revoked at cleanup, and neither the report nor the transcript contains it raw or as hex, percent or base64."
+}

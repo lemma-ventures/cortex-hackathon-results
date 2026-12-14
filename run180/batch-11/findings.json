@@ -9,24 +9,13 @@
     "Scientific and disclosure review are pending."
   ],
   "missing_or_failed": {
-    "RUN-06": {
-      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
-      "pid": 85820,
-      "request": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-06/request.json",
-      "reserved_cents": 1500,
-      "started_at": "2026-12-14T18:26:36.549493+00:00",
-      "status": "running"
-    },
-    "RUN-07": {
-      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
-      "pid": 85822,
-      "request": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-07/request.json",
-      "reserved_cents": 1500,
-      "started_at": "2026-12-14T18:26:36.560573+00:00",
-      "status": "running"
-    },
     "RUN-08": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 92706,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-08/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T18:34:32.275746+00:00",
+      "status": "running"
     },
     "RUN-10": {
       "status": "pending"
@@ -192,6 +181,107 @@
         "uncertainties": [
           "No direct cGAS-STING-MEF2C compound; blarcamesine is phenotype-only.",
           "Names unverified outside approved sources."
+        ]
+      }
+    },
+    "RUN-06": {
+      "artifact_sha256": "9a7338e4a3ecc6598815eb8ba32f14a7fc02be22e100e132aac92f29ce0c640c",
+      "evidence": {
+        "candidate": {
+          "action": "inhibitor",
+          "compound_id": "InvivoGen inh-h151",
+          "compound_name": "H-151",
+          "support": "qualified; no Informer identity",
+          "target": "STING"
+        },
+        "claims": [
+          {
+            "locator": "sheet1 rows 3-173, cols C,F,AB",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "ACCEPT ABSTENTION: 171 records lack H-151/STING names; no structural identity is established.",
+            "submission_id": "7c3638b77abd31ae",
+            "support": "inferred"
+          },
+          {
+            "locator": "PDF pp.2,13",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "QUALIFY H-151: vendor ID, STING inhibition and dosing are supported; structure and direct potency are not.",
+            "submission_id": "7cd37b9e989032ab",
+            "support": "inferred"
+          },
+          {
+            "locator": "PDF pp.8-9,13",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "QUALIFY H-151 on Lee evidence; REJECT any MRT67307-to-STING identity or target bridge.",
+            "submission_id": "b4e041b298557203",
+            "support": "inferred"
+          }
+        ],
+        "data_coverage": {
+          "decisions": "1 abstain accepted;2 qualified",
+          "missing": "none identifiable",
+          "proposals_reviewed": 3
+        },
+        "disposition": "result",
+        "schema_version": 1,
+        "stage": "RUN-06",
+        "uncertainties": [
+          "No H-151 structure/stereochemistry/salt, direct engagement, potency/selectivity or exposure; MRT67307 phagocytosis is cytotoxicity-confounded (s003 row13: BV2 count 17.56%).",
+          "Informer: 10 uM, two-point myelin assay, not A-beta uptake; fluorescence can interfere."
+        ]
+      }
+    },
+    "RUN-07": {
+      "artifact_sha256": "0f7da66af9b8fd501b879a28961bf2d699a7a38195520c8a3b71a11d56979118",
+      "evidence": {
+        "candidate": {
+          "action": "inhibitor",
+          "compound_id": "InvivoGen inh-h151",
+          "compound_name": "H-151",
+          "support": "qualified; no Informer match",
+          "target": "STING/TMEM173"
+        },
+        "claims": [
+          {
+            "locator": "rows3-173",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "ACCEPT abstention: H-151/STING/cGAS absent; aliases remain possible.",
+            "submission_id": "7c3638b77abd31ae",
+            "support": "observed"
+          },
+          {
+            "locator": "pp6,9;Figs3,5m",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "QUALIFY: OLM/plaque benefit; MEF2C-KO abolished human iMG uptake rescue.",
+            "submission_id": "b4e041b298557203",
+            "support": "observed"
+          },
+          {
+            "locator": "rows3-173",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "QUALIFY as paper-only: no H-151/STING in 171 Informer records.",
+            "submission_id": "7cd37b9e989032ab",
+            "support": "inferred"
+          },
+          {
+            "locator": "pp6,11",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "Systemic dosing leaves peripheral/other-cell mechanisms; ORM was null.",
+            "submission_id": "b4e041b298557203;7cd37b9e989032ab",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "missing": 0,
+          "proposals": 3,
+          "read": 7,
+          "unread": "2 oversized PDFs"
+        },
+        "disposition": "result",
+        "schema_version": 1,
+        "stage": "RUN-07",
+        "uncertainties": [
+          "Direct engagement/selectivity/structure unverified; MRT67307 BV2 toxicity (0ac6d71290c16091fe6a884e75a7dd7874530f70d74d84d1a3c2348d0a7313e5,row13G)."
         ]
       }
     },
