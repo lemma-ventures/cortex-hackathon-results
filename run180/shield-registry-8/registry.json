@@ -1,0 +1,22 @@
+{
+  "deadline": 1797281610.0,
+  "entries": {
+    "297c420c-7874-4dcc-b31c-f208c2909fb1": {
+      "active": false,
+      "cents": 67,
+      "deadline": 1797269686.6163368,
+      "requests": 120,
+      "stage": "RUN-01"
+    },
+    "cfcc3100-c8e5-446d-852c-bdb377f70967": {
+      "active": false,
+      "cents": 1500,
+      "deadline": 1797270261.782341,
+      "requests": 120,
+      "stage": "RUN-02"
+    }
+  },
+  "plan_sha256": "eaa6402567030601203a8b6fd54293d217f8db12ed6a8dff2256b881aca746e0",
+  "schema_version": 1,
+  "total_cents": 12000
+}

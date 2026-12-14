@@ -7,7 +7,7 @@
     ],
     "deadline": "2026-12-14T13:00:00-08:00",
     "max_parallel": 3,
-    "reference": "Martyn, chat 2026-12-14: 'Raise to $120' (14:55Z) and 'You have my go ahead' (15:5xZ) for a full rerun at f98ff8c5; collections, route and raised per-stage limits per Romain https://github.com/lemma-ventures/scripps-private/issues/17#issuecomment-7696714240 and #issuecomment-7697235806",
+    "reference": "Martyn, chat 2026-12-14: 'Raise to $120' (14:55Z) and 'yes, run batch 8' (17:00Z); collections, route and raised per-stage limits per Romain https://github.com/lemma-ventures/scripps-private/issues/17#issuecomment-7696714240 and #issuecomment-7697235806",
     "total_cents": 12000
   },
   "cleanup_seconds": 360,
@@ -16,13 +16,13 @@
     "renderer-qualified": {
       "accepted_by": "Martyn",
       "path": "/Users/martynharler/repos/lemma/run180/private/qualification/qualification.json",
-      "reference": "chat 2026-12-14: Martyn 'You have my go ahead' (same receipt, batch 7)",
+      "reference": "chat 2026-12-14: Martyn 'yes, run batch 8' (same receipt, batch 8 at 9da3f591)",
       "sha256": "1095f1fa186cfdddd214002b1430efb33406f4ffe81370284a249d5faf4c67ec"
     },
     "runtime-qualification": {
       "accepted_by": "Martyn",
       "path": "/Users/martynharler/repos/lemma/run180/private/qualification/qualification.json",
-      "reference": "chat 2026-12-14: Martyn 'You have my go ahead' (same receipt, batch 7)",
+      "reference": "chat 2026-12-14: Martyn 'yes, run batch 8' (same receipt, batch 8 at 9da3f591)",
       "sha256": "1095f1fa186cfdddd214002b1430efb33406f4ffe81370284a249d5faf4c67ec"
     }
   },
@@ -112,7 +112,7 @@
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/publishing.md",
-      "sha256": "cd5b35d0437c5c9427fa40ee234f5d993e94ad59cbafe219eb08d14b90fbdf94"
+      "sha256": "03341987f272446758062d8aaf725711ea6c2cd6aecdbd479ad0d83882670ec1"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/__init__.py",
@@ -140,7 +140,7 @@
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py",
-      "sha256": "ede71f99d59c383ecb1b51a10899d8e49c9db3354b8339b9f798cd7c46dda6a0"
+      "sha256": "04f47639386f430a6d2e4f8723e87af43a3af8d3f2c63ff9a66f855bb4e155c6"
     },
     {
       "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/plan.py",
@@ -200,7 +200,7 @@
     "python": "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
     "shield_host": "192.168.7.51",
     "shield_port": 18901,
-    "shield_registry": "/Users/martynharler/repos/lemma/run180/private/shield-registry-7",
+    "shield_registry": "/Users/martynharler/repos/lemma/run180/private/shield-registry-8",
     "shield_state": "/Users/martynharler/.captaincode/shield-openshell"
   },
   "schema_version": 1,
