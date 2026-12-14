@@ -1,0 +1,583 @@
+{
+  "approval": {
+    "approved_by": "Romain",
+    "collections": [
+      "inputs/informer-set",
+      "inputs/lee2026"
+    ],
+    "deadline": "2026-12-14T10:30:00-08:00",
+    "max_parallel": 3,
+    "reference": "https://github.com/lemma-ventures/scripps-private/issues/17#issuecomment-7696714240 + limits raised https://github.com/lemma-ventures/scripps-private/issues/17#issuecomment-7697235806; Martyn (chat 11:5xZ): USD 15 and 1800 s per stage, deadline moved, night total kept <= USD 60 (batch 4: USD 40 after worst-case batches 1-3)",
+    "total_cents": 4000
+  },
+  "cleanup_seconds": 360,
+  "deadline": "2026-12-14T10:30:00-08:00",
+  "gates": {
+    "renderer-qualified": {
+      "accepted_by": "Martyn",
+      "path": "/Users/martynharler/repos/lemma/run180/private/qualification/qualification.json",
+      "reference": "chat 2026-12-14: Martyn 'Yes, launch' (same receipt, batch 4)",
+      "sha256": "1095f1fa186cfdddd214002b1430efb33406f4ffe81370284a249d5faf4c67ec"
+    },
+    "runtime-qualification": {
+      "accepted_by": "Martyn",
+      "path": "/Users/martynharler/repos/lemma/run180/private/qualification/qualification.json",
+      "reference": "chat 2026-12-14: Martyn 'Yes, launch' (same receipt, batch 4)",
+      "sha256": "1095f1fa186cfdddd214002b1430efb33406f4ffe81370284a249d5faf4c67ec"
+    }
+  },
+  "kind": "scripps_experiment_batch",
+  "max_parallel": 3,
+  "mode": "discovery",
+  "pins": [
+    {
+      "path": "/Users/martynharler/.captaincode/shield-openshell/generated/extension_pb2.py",
+      "sha256": "e263db7cf7c875b0954489876529bfd9cb16af057bfd993d70012931713a5195"
+    },
+    {
+      "path": "/Users/martynharler/.captaincode/shield-openshell/generated/extension_pb2_grpc.py",
+      "sha256": "731b963d39e02970d1f2dfce7c11de3f0e2ec5d55c9208cd0d883c4d8e5ab12b"
+    },
+    {
+      "path": "/Users/martynharler/.captaincode/shield-openshell/generated/supervisor_middleware_pb2.py",
+      "sha256": "9a6927a573cf41dbb14fbd18abd6ea8e4c4ad0a29cd88e0edced4ed575c62225"
+    },
+    {
+      "path": "/Users/martynharler/.captaincode/shield-openshell/generated/supervisor_middleware_pb2_grpc.py",
+      "sha256": "34c9f51118f3ee068b4ff73aab79f454056dc037095b737335c30564262f069b"
+    },
+    {
+      "path": "/Users/martynharler/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/bin/python3.12",
+      "sha256": "e2605291e058fdbe3102e8185d0ac5fe0e063398de617010a6af3a42a78f05e3"
+    },
+    {
+      "path": "/Users/martynharler/.config/openshell/gateway.d/captain-shield.toml",
+      "sha256": "16241ab3e028f1c91508127d7c3cad4cdf93a6fca510031565f9d6aa33dba409"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/agent.json",
+      "sha256": "0c117c0531737ce825d3703fc52a66f0f1140eead7465ed7e239572443bd2b3f"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/input-manifests.json",
+      "sha256": "dc3399dc17a8dbe276c6481273515226b594e9019b74d802c1c4b26a5158e4d0"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-01.md",
+      "sha256": "cbc3cbb55a1fec987e6458fa2bbefba208dbcafefaba1906c92d92c5a993e6d0"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-02.md",
+      "sha256": "f9fed10767f3382c1fb5d82f7a27e0023e520d8b634acfe35a6600d214e5d367"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-04.md",
+      "sha256": "af85853d35279e72108a98789654c3eee073abb412a825f0480baa179d0475a7"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-05.md",
+      "sha256": "0f06970f126a8f3b82d74d5455eb964e9c4b489454529b18f2dbd04c9f1856e5"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-06.md",
+      "sha256": "56024c179b92f7dfdb319ef12ec59b1a8bbe14c8602176a07eb368766487802a"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-07.md",
+      "sha256": "8c690c1a6e1219795316bf9938e390d05bbd56d7e5736209e584a628906183e1"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-08.md",
+      "sha256": "e16e8c8a3be2360bda8f3e3143be6ce39ea3bd32a94b24f20679694f24f9ee56"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-FIG.md",
+      "sha256": "42d34051f9ddc44f771ccb361c2e2e9d73d9a8811241492fc48bad21e6d853d5"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-P1.md",
+      "sha256": "1a48b8796e04bfbf232ca96662c117a48e53833b96f0971cda9305ad811158cb"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-P2.md",
+      "sha256": "bab9f7f0e3831085922bc3b42f04be0a6f540c0d44db9cecbb5f3e098e8c089b"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-P3.md",
+      "sha256": "e24b8b2dad78cc1f86ea558a1e8ebade19eb066352561f3981d36c1d31ab02eb"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-REP.md",
+      "sha256": "b9123172f3765369e48518e6c97a9d48431aea324e7affc1e9434d18eccc63e6"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/publishing.md",
+      "sha256": "d2827f4baafa82ead8546ba3f9ea8b6a7fd539ee124515d506eb22defefa3704"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/__init__.py",
+      "sha256": "cf862ee039ee4718c1b2ef17c462b73d5f6ce3474306b6671ca5ed5b342ed5f5"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/build_worker.py",
+      "sha256": "0336928188c9dbd9cbbaa7a4e3281688d83baa27ac7a52be27fb9b8b24761a35"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/common.py",
+      "sha256": "1fdd20a3aad9683ca616a76f9c27f20a06170ba0db92cceeb841a87e7382bcca"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/engine.py",
+      "sha256": "cffbcf529cb7f432e5dd25ecbf2d0d02770eca468a225f1d29e4ffddac25d874"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/handoff.py",
+      "sha256": "a7eed9c475ae99d0318633bd487b83a1fa95efb68150e6255b907e94fef39509"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/mcp.py",
+      "sha256": "1c63c1f502cfb88435a9dd0ef54a0e844c8a693e11a66076e3769fdaa1fcf6c2"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py",
+      "sha256": "185543fd99fe7cc0e505c30289b4115413851fd774bd3577945ffa9942053552"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/plan.py",
+      "sha256": "852d5e3ae89b84a7c69159eef806e9e3ab3d5d857d01aee65f8e1c2707d0ae04"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/reader.py",
+      "sha256": "b0899f44b163fb0a4be4b0059f3bdee0cbbda16d293acd82b5599d0e03253c77"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/rehearsal.py",
+      "sha256": "397a40c819f3da42bfa749307607f300d8ed9e037171e66cdba2e7e4285ddae7"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/report.py",
+      "sha256": "573a1ca562a39f32184505fd448625755d591f756e5d77ef650c9d21718ad7ef"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/shield.py",
+      "sha256": "f2cc3f472d17430f9823a6bdca4597347a665820f87ff800436c9587d42d20ac"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/run_experiment.py",
+      "sha256": "2f73553ef49ccd7c8e5d9722fae0dea30885e8b7d2b8880950b63948513ecb2b"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-host/infra/irods/mcp/openshell/model/lanes/openrouter-kimi-fireworks.json",
+      "sha256": "d2835ad03fd7ab7110d1f9e5b4dd15fb9268f236fac2740020473a8d316c853e"
+    },
+    {
+      "path": "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/bin/python3.15",
+      "sha256": "0e40104cd7419fb3192b6f4d8dc9855dadc24f91b7a266a7140decf92cb88cd5"
+    }
+  ],
+  "report_seconds": 30,
+  "runtime": {
+    "agent": {
+      "path": "/Users/martynharler/repos/lemma/run180/private/agent.json",
+      "sha256": "0c117c0531737ce825d3703fc52a66f0f1140eead7465ed7e239572443bd2b3f"
+    },
+    "captain_dir": "/Users/martynharler/repos/lemma/run180/captain",
+    "delegator": "/Users/martynharler/.config/scripps-mcp/delegator",
+    "gateway_id": "openshell",
+    "gateway_registration": {
+      "path": "/Users/martynharler/.config/openshell/gateway.d/captain-shield.toml",
+      "sha256": "16241ab3e028f1c91508127d7c3cad4cdf93a6fca510031565f9d6aa33dba409"
+    },
+    "host_tools_dir": "/Users/martynharler/repos/lemma/run180/scripps-host",
+    "input_manifests": {
+      "path": "/Users/martynharler/repos/lemma/run180/private/input-manifests.json",
+      "sha256": "dc3399dc17a8dbe276c6481273515226b594e9019b74d802c1c4b26a5158e4d0"
+    },
+    "lane": {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-host/infra/irods/mcp/openshell/model/lanes/openrouter-kimi-fireworks.json",
+      "sha256": "d2835ad03fd7ab7110d1f9e5b4dd15fb9268f236fac2740020473a8d316c853e"
+    },
+    "python": "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+    "shield_host": "192.168.7.51",
+    "shield_port": 18901,
+    "shield_registry": "/Users/martynharler/repos/lemma/run180/private/shield-registry-4",
+    "shield_state": "/Users/martynharler/.captaincode/shield-openshell"
+  },
+  "schema_version": 1,
+  "staged_reveal": false,
+  "stages": [
+    {
+      "cents": 0,
+      "collections": [],
+      "command": null,
+      "depends_on": [],
+      "enabled": true,
+      "id": "RUN-00",
+      "kind": "qualification",
+      "prompt": null,
+      "requests": 120,
+      "requires": [
+        "runtime-qualification"
+      ],
+      "result_reads": [],
+      "seconds": 120
+    },
+    {
+      "cents": 1500,
+      "collections": [
+        "inputs/informer-set",
+        "inputs/lee2026"
+      ],
+      "command": [
+        "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+        "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py"
+      ],
+      "depends_on": [
+        "RUN-00"
+      ],
+      "enabled": true,
+      "id": "RUN-01",
+      "kind": "agent",
+      "prompt": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-01.md",
+      "requests": 120,
+      "requires": [],
+      "result_reads": [],
+      "seconds": 1800
+    },
+    {
+      "cents": 1500,
+      "collections": [
+        "inputs/informer-set",
+        "inputs/lee2026"
+      ],
+      "command": [
+        "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+        "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py"
+      ],
+      "depends_on": [
+        "RUN-01"
+      ],
+      "enabled": true,
+      "id": "RUN-02",
+      "kind": "agent",
+      "prompt": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-02.md",
+      "requests": 120,
+      "requires": [],
+      "result_reads": [
+        "RUN-01"
+      ],
+      "seconds": 1800
+    },
+    {
+      "cents": 0,
+      "collections": [],
+      "command": null,
+      "depends_on": [
+        "RUN-00"
+      ],
+      "enabled": false,
+      "id": "RUN-03",
+      "kind": "qualification",
+      "prompt": null,
+      "requests": 120,
+      "requires": [],
+      "result_reads": [],
+      "seconds": 120
+    },
+    {
+      "cents": 1500,
+      "collections": [
+        "inputs/informer-set",
+        "inputs/lee2026"
+      ],
+      "command": [
+        "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+        "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py"
+      ],
+      "depends_on": [
+        "RUN-02"
+      ],
+      "enabled": false,
+      "id": "RUN-04",
+      "kind": "agent",
+      "prompt": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-04.md",
+      "requests": 120,
+      "requires": [],
+      "result_reads": [
+        "RUN-02"
+      ],
+      "seconds": 1800
+    },
+    {
+      "cents": 1500,
+      "collections": [
+        "inputs/informer-set",
+        "inputs/lee2026"
+      ],
+      "command": [
+        "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+        "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py"
+      ],
+      "depends_on": [
+        "RUN-02"
+      ],
+      "enabled": true,
+      "id": "RUN-05",
+      "kind": "agent",
+      "prompt": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-05.md",
+      "requests": 120,
+      "requires": [],
+      "result_reads": [
+        "RUN-02"
+      ],
+      "seconds": 1800
+    },
+    {
+      "cents": 1500,
+      "collections": [
+        "inputs/informer-set",
+        "inputs/lee2026"
+      ],
+      "command": [
+        "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+        "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py"
+      ],
+      "depends_on": [
+        "RUN-05"
+      ],
+      "enabled": true,
+      "id": "RUN-P1",
+      "kind": "agent",
+      "prompt": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-P1.md",
+      "requests": 120,
+      "requires": [],
+      "result_reads": [],
+      "seconds": 1800
+    },
+    {
+      "cents": 1500,
+      "collections": [
+        "inputs/informer-set",
+        "inputs/lee2026"
+      ],
+      "command": [
+        "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+        "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py"
+      ],
+      "depends_on": [
+        "RUN-05"
+      ],
+      "enabled": true,
+      "id": "RUN-P2",
+      "kind": "agent",
+      "prompt": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-P2.md",
+      "requests": 120,
+      "requires": [],
+      "result_reads": [],
+      "seconds": 1800
+    },
+    {
+      "cents": 1500,
+      "collections": [
+        "inputs/informer-set",
+        "inputs/lee2026"
+      ],
+      "command": [
+        "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+        "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py"
+      ],
+      "depends_on": [
+        "RUN-05"
+      ],
+      "enabled": true,
+      "id": "RUN-P3",
+      "kind": "agent",
+      "prompt": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-P3.md",
+      "requests": 120,
+      "requires": [],
+      "result_reads": [],
+      "seconds": 1800
+    },
+    {
+      "cents": 1500,
+      "collections": [
+        "inputs/informer-set",
+        "inputs/lee2026"
+      ],
+      "command": [
+        "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+        "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py"
+      ],
+      "depends_on": [
+        "RUN-P1",
+        "RUN-P2",
+        "RUN-P3"
+      ],
+      "enabled": true,
+      "id": "RUN-06",
+      "kind": "agent",
+      "prompt": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-06.md",
+      "requests": 120,
+      "requires": [],
+      "result_reads": [],
+      "seconds": 1800
+    },
+    {
+      "cents": 1500,
+      "collections": [
+        "inputs/informer-set",
+        "inputs/lee2026"
+      ],
+      "command": [
+        "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+        "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py"
+      ],
+      "depends_on": [
+        "RUN-P1",
+        "RUN-P2",
+        "RUN-P3"
+      ],
+      "enabled": true,
+      "id": "RUN-07",
+      "kind": "agent",
+      "prompt": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-07.md",
+      "requests": 120,
+      "requires": [],
+      "result_reads": [],
+      "seconds": 1800
+    },
+    {
+      "cents": 1500,
+      "collections": [
+        "inputs/informer-set",
+        "inputs/lee2026"
+      ],
+      "command": [
+        "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+        "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py"
+      ],
+      "depends_on": [
+        "RUN-06",
+        "RUN-07"
+      ],
+      "enabled": true,
+      "id": "RUN-08",
+      "kind": "agent",
+      "prompt": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-08.md",
+      "requests": 120,
+      "requires": [],
+      "result_reads": [
+        "RUN-06",
+        "RUN-07"
+      ],
+      "seconds": 1800
+    },
+    {
+      "cents": 0,
+      "collections": [],
+      "command": null,
+      "depends_on": [
+        "RUN-00"
+      ],
+      "enabled": false,
+      "id": "RUN-09",
+      "kind": "command",
+      "prompt": null,
+      "requests": 120,
+      "requires": [],
+      "result_reads": [],
+      "seconds": 120
+    },
+    {
+      "cents": 1500,
+      "collections": [
+        "inputs/informer-set",
+        "inputs/lee2026"
+      ],
+      "command": [
+        "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+        "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py"
+      ],
+      "depends_on": [
+        "RUN-08"
+      ],
+      "enabled": true,
+      "id": "RUN-FIG",
+      "kind": "agent",
+      "prompt": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-FIG.md",
+      "requests": 120,
+      "requires": [
+        "renderer-qualified"
+      ],
+      "result_reads": [
+        "RUN-08"
+      ],
+      "seconds": 1800
+    },
+    {
+      "cents": 1500,
+      "collections": [
+        "inputs/informer-set",
+        "inputs/lee2026"
+      ],
+      "command": [
+        "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+        "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py"
+      ],
+      "depends_on": [
+        "RUN-FIG"
+      ],
+      "enabled": true,
+      "id": "RUN-REP",
+      "kind": "agent",
+      "prompt": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-REP.md",
+      "requests": 120,
+      "requires": [],
+      "result_reads": [
+        "RUN-FIG"
+      ],
+      "seconds": 1800
+    },
+    {
+      "cents": 0,
+      "collections": [],
+      "command": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/report.py"
+      ],
+      "depends_on": [
+        "RUN-REP",
+        "RUN-09"
+      ],
+      "enabled": true,
+      "id": "RUN-10",
+      "kind": "command",
+      "prompt": null,
+      "requests": 120,
+      "requires": [],
+      "result_reads": [
+        "RUN-REP"
+      ],
+      "seconds": 120
+    },
+    {
+      "cents": 0,
+      "collections": [],
+      "command": null,
+      "depends_on": [
+        "RUN-10"
+      ],
+      "enabled": false,
+      "id": "RUN-PLAY",
+      "kind": "command",
+      "prompt": null,
+      "requests": 120,
+      "requires": [],
+      "result_reads": [
+        "RUN-10"
+      ],
+      "seconds": 120
+    }
+  ],
+  "total_cents": 4000
+}

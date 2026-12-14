@@ -1,0 +1,140 @@
+{
+  "kind": "blinded_proposals",
+  "proposals": [
+    {
+      "candidate": {
+        "action": "inhibitor",
+        "compound_id": "InvivoGen:inh-h151",
+        "compound_name": "H-151",
+        "support": "observed",
+        "target": "STING"
+      },
+      "claims": [
+        {
+          "locator": "PDF pp.6-7; Fig.3",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 improved spatial memory and reduced A\u03b2 plaque area/size in aged 5xFAD mice.",
+          "support": "observed"
+        },
+        {
+          "locator": "PDF pp.8-9; Fig.4; Ext.Data Fig.8k-m",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 blocked diABZI-induced IFN genes and IRF3 binding, preserved MEF2 binding, and maintained FITC-A\u03b2 uptake in SIM-A9 cells.",
+          "support": "observed"
+        },
+        {
+          "locator": "PDF pp.9-10; Fig.5m",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 preserved A\u03b2 uptake in WT human iPSC-derived microglia but not in isogenic MEF2C-knockout cells.",
+          "support": "observed"
+        },
+        {
+          "locator": "PDF p.13, Methods",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "Methods identify H-151 as InvivoGen inh-h151; cell assays used 10 \u00b5M H-151 pretreatment before 10 \u00b5M diABZI.",
+          "support": "observed"
+        }
+      ],
+      "data_coverage": {
+        "scope": "Lee2026 and Informer",
+        "sources_read": 5
+      },
+      "disposition": "result",
+      "id": "proposal-1",
+      "submission_id": "675af95291c029f6",
+      "uncertainties": [
+        "No H-151 structure/CAS was supplied; identity is name/catalog only. Systemic dosing does not prove microglia-autonomous action."
+      ]
+    },
+    {
+      "candidate": null,
+      "claims": [
+        {
+          "locator": "PDF p.13; processed text searched",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "Methods identify H-151 only by vendor/catalog; processed text gives no structure, salt/prodrug status or selectivity panel.",
+          "support": "observed"
+        },
+        {
+          "locator": "PDF pp.6,9-10; Figs.3,5m",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 improved OLM and lowered amyloid in aged 5xFAD mice; it preserved A\u03b2 uptake in WT but not MEF2C-KO human iMGs.",
+          "support": "observed"
+        },
+        {
+          "locator": "Annotation sheet rows 3-173, cols C,D,F,AB",
+          "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+          "statement": "No H-151, diABZI, STING or TMEM173 string occurs in the 171 Informer compound records.",
+          "support": "observed"
+        },
+        {
+          "locator": "PDF p.1, Experimental details",
+          "source_sha256": "95009e6e6d24a342f99a2a6eb8fef490ade989f5ac0e2cc68ed58da8a54994fb",
+          "statement": "Informer assays were 10 \u03bcM duplicate-average pHrodo-myelin uptake/viability in HMC3/BV2 cells, not A\u03b2 uptake.",
+          "support": "observed"
+        }
+      ],
+      "data_coverage": {
+        "informer_compounds": 171,
+        "large_unfetched": 2,
+        "lee_text": "34 pages"
+      },
+      "disposition": "abstain",
+      "id": "proposal-2",
+      "submission_id": "7e055019c3cac01c",
+      "uncertainties": [
+        "No verified H-151 structure means an unlabelled equivalent is not excluded; resemblance would not establish mechanism.",
+        "Systemic H-151 does not establish microglia-autonomous action (Lee PDF p.11)."
+      ]
+    },
+    {
+      "candidate": {
+        "action": "inhibitor",
+        "compound_id": "InvivoGen inh-h151",
+        "compound_name": "H-151",
+        "support": "observed pathway and amyloid phenotypes; binding unknown",
+        "target": "STING"
+      },
+      "claims": [
+        {
+          "locator": "PDF p.13, Methods",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 is identified as a STING inhibitor, InvivoGen inh-h151.",
+          "support": "observed"
+        },
+        {
+          "locator": "PDF p.8, Results",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 blocked diABZI-induced IFN genes and preserved A\u03b2 uptake in SIM-A9 cells.",
+          "support": "observed"
+        },
+        {
+          "locator": "PDF p.6, Results",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "In aged 5xFAD mice H-151 improved OLM and reduced plaques; ORM was not significantly changed.",
+          "support": "observed"
+        },
+        {
+          "locator": "PDF p.9, Results",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 preserved A\u03b2 uptake in WT but not MEF2C-KO human iMGs.",
+          "support": "observed"
+        }
+      ],
+      "data_coverage": {
+        "lee_pages_read": 34,
+        "note": "Large PDFs not fetched; no Informer H-151/STING record.",
+        "papers_read": 2,
+        "sheets_read": 2
+      },
+      "disposition": "result",
+      "id": "proposal-3",
+      "submission_id": "2842babfb739dbcb",
+      "uncertainties": [
+        "Structure/CAS, potency, selectivity and direct binding are unreported; MEF2C is downstream.",
+        "Systemic dosing cannot exclude peripheral/other-cell effects (Lee p.11)."
+      ]
+    }
+  ],
+  "schema_version": 1
+}

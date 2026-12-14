@@ -1,0 +1,64 @@
+{
+  "deadline": 1797281610.0,
+  "entries": {
+    "2c6c6fae-bf6a-4afa-ac53-e83fc181f523": {
+      "active": false,
+      "cents": 59,
+      "deadline": 1797263169.992469,
+      "requests": 120,
+      "stage": "RUN-05"
+    },
+    "385471a2-5ec9-480c-ae16-cafdc24dca2d": {
+      "active": false,
+      "cents": 26,
+      "deadline": 1797264277.816577,
+      "requests": 120,
+      "stage": "RUN-07"
+    },
+    "45f348a8-3a7f-40ff-88ab-a0a42cc828be": {
+      "active": false,
+      "cents": 140,
+      "deadline": 1797263699.092594,
+      "requests": 120,
+      "stage": "RUN-P2"
+    },
+    "be480311-e00b-4580-897a-2212e688d926": {
+      "active": false,
+      "cents": 61,
+      "deadline": 1797262701.836554,
+      "requests": 120,
+      "stage": "RUN-02"
+    },
+    "e5e23770-d3cc-431f-8179-62f49b2ade6c": {
+      "active": false,
+      "cents": 59,
+      "deadline": 1797262022.1253939,
+      "requests": 120,
+      "stage": "RUN-01"
+    },
+    "ef4c932c-a298-4156-801e-9768719a35cb": {
+      "active": false,
+      "cents": 223,
+      "deadline": 1797263699.08437,
+      "requests": 120,
+      "stage": "RUN-P1"
+    },
+    "f0d4ef00-1ad5-459c-a45e-4690341e8eb5": {
+      "active": false,
+      "cents": 35,
+      "deadline": 1797264277.804744,
+      "requests": 120,
+      "stage": "RUN-06"
+    },
+    "fec73a17-26d3-4821-ba52-ca8361fbcaf5": {
+      "active": false,
+      "cents": 98,
+      "deadline": 1797263699.099818,
+      "requests": 120,
+      "stage": "RUN-P3"
+    }
+  },
+  "plan_sha256": "5357b7f531465a241bfc23a68bb3b37e8e4b7e19ec90c701ac83ae3ab0efc616",
+  "schema_version": 1,
+  "total_cents": 12000
+}

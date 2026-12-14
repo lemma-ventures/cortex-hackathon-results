@@ -1,0 +1,59 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 505B done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for 127.0.0.1:5001/captain-worker@sha256:02775b24709e32e90f8951536ce3265f60f2c2352a47352e46004c1e3f051f95
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/5] FROM 127.0.0.1:5001/captain-worker@sha256:02775b24709e32e90f8951536ce3265f60f2c2352a47352e46004c1e3f051f95
+#4 resolve 127.0.0.1:5001/captain-worker@sha256:02775b24709e32e90f8951536ce3265f60f2c2352a47352e46004c1e3f051f95 done
+#4 CACHED
+
+#5 [internal] load build context
+#5 transferring context: 50.49MB 0.4s done
+#5 DONE 0.4s
+
+#6 [2/5] COPY . /usr/local/lib/scripps-discovery/
+#6 DONE 0.3s
+
+#7 [3/5] RUN python3 -m pip install --no-index --find-links /usr/local/lib/scripps-discovery/wheels --require-hashes --no-cache-dir -r /usr/local/lib/scripps-discovery/pdf.txt -r /usr/local/lib/scripps-discovery/chemistry.txt && rm -rf /usr/local/lib/scripps-discovery/wheels
+#7 2.222 Looking in links: /usr/local/lib/scripps-discovery/wheels
+#7 2.229 Processing /usr/local/lib/scripps-discovery/wheels/pypdf-7.3.1-py3-none-any.whl (from -r /usr/local/lib/scripps-discovery/pdf.txt (line 5))
+#7 2.251 Processing /usr/local/lib/scripps-discovery/wheels/rdkit-2026.9.3-cp312-cp312-manylinux_2_28_aarch64.whl (from -r /usr/local/lib/scripps-discovery/chemistry.txt (line 3))
+#7 2.558 Processing /usr/local/lib/scripps-discovery/wheels/numpy-2.5.5-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (from -r /usr/local/lib/scripps-discovery/chemistry.txt (line 4))
+#7 2.604 Processing /usr/local/lib/scripps-discovery/wheels/pillow-13.0.0-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (from -r /usr/local/lib/scripps-discovery/chemistry.txt (line 5))
+#7 2.642 Installing collected packages: pypdf, pillow, numpy, rdkit
+#7 5.587 Successfully installed numpy-2.5.5 pillow-13.0.0 pypdf-7.3.1 rdkit-2026.9.3
+#7 5.587 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#7 DONE 5.8s
+
+#8 [4/5] RUN python3 /usr/local/lib/scripps-discovery/reader.py selftest
+#8 0.350 {"pypdf": "7.3.1", "rdkit": "2026.09.3", "synthetic_inchi_key": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N", "synthetic_svg_sha256": "b080ea37c752d0a770d254fc5ba8f7a38c37d4f36eff993a7c3c4d7aeca05eac"}
+#8 DONE 0.4s
+
+#9 [5/5] WORKDIR /sandbox
+#9 DONE 0.0s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 2.9s done
+#10 exporting manifest sha256:7b5a4e1b0400a4bf7937f17dcd9b706a52c151ea0ef8e7212fdf06915a1b7faf done
+#10 exporting config sha256:5cd9fe98a48f3abc9341ecaaf17bf2f1c36babeabb88287374d810fc652f4d67 done
+#10 exporting attestation manifest sha256:40f207ad83d96a3a97ef18935b1bde78921647339d3e681240c75a52911ae46d done
+#10 exporting manifest list sha256:5846af66aea62738dcd9b414fff0f4a368d798adb82f1e94e751c335d932d5fe done
+#10 naming to 127.0.0.1:5001/scripps-discovery:20261214 done
+#10 unpacking to 127.0.0.1:5001/scripps-discovery:20261214
+#10 unpacking to 127.0.0.1:5001/scripps-discovery:20261214 1.1s done
+#10 DONE 4.1s
+
+ [33m1 warning found (use docker --debug to expand):
+[0m - InvalidDefaultArgInFrom: Default value for ARG ${CAPTAIN_WORKER_IMAGE} results in empty or invalid base image name (line 2)
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/taja5shr65n3e9ybp6gfe6lxb
+Built locally. Push to the existing local registry, then pin its RepoDigest in agent.json before qualification.

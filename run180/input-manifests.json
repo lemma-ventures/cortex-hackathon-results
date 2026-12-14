@@ -1,0 +1,131 @@
+{
+  "inputs/informer-set": [
+    {
+      "bytes": 368543,
+      "name": "PMC9019904-supplementaryFiles.zip",
+      "sha256": "e25f9fe0f80f4884cb66e07822e3e180201d7e4c49c1b78e9badf17bbe806fbf"
+    },
+    {
+      "bytes": 133517,
+      "name": "PMC9019904.xml",
+      "sha256": "3029ad3dbe7d2bb1c75829aea44f42336fe06dce0a699e79fa05e40e7ed6a303"
+    },
+    {
+      "bytes": 3999,
+      "name": "TRC2-8-e12246-g001.gif",
+      "sha256": "da8d4aeffd46845d3861d67591911d7235e7bb91d526a76a475bded6adfd72b4"
+    },
+    {
+      "bytes": 28138,
+      "name": "TRC2-8-e12246-g001.jpg",
+      "sha256": "97b41da7c8002df431a3b02ae0c27821ccf0311d4a127c376538813c85d183c6"
+    },
+    {
+      "bytes": 6645,
+      "name": "TRC2-8-e12246-g002.gif",
+      "sha256": "e35dc38696082da58bd2503f275ae02f74291440bdcf280e31a31585f0f89c67"
+    },
+    {
+      "bytes": 56401,
+      "name": "TRC2-8-e12246-g002.jpg",
+      "sha256": "dac83f28aed65ccc2a894d3d89f47a3434f540ee25f7f24dd9df085f90ccb31e"
+    },
+    {
+      "bytes": 2190,
+      "name": "TRC2-8-e12246-g003.gif",
+      "sha256": "2f664fb9dfe2b2ffd3bf4424c72bf40c41c50e14ab37473a12496b68c02e3682"
+    },
+    {
+      "bytes": 17595,
+      "name": "TRC2-8-e12246-g003.jpg",
+      "sha256": "f0d869908866a88359dfb359b73ea64497bf610e988742bd3e068c2320456b41"
+    },
+    {
+      "bytes": 4110,
+      "name": "TRC2-8-e12246-g004.gif",
+      "sha256": "32ec323aa40d1da15d00db3bf042705decf035fb5e5e41780be8ae975276bbb4"
+    },
+    {
+      "bytes": 50155,
+      "name": "TRC2-8-e12246-g004.jpg",
+      "sha256": "a128a45fbd211edf1eaa72cdd6cefcc6dd4f1486f82cdffebf2428c88f9bde56"
+    },
+    {
+      "bytes": 4204,
+      "name": "TRC2-8-e12246-g005.gif",
+      "sha256": "bd913b621e2d17c61c3c27736be5520a0a6f84a3c527deba60ed8d8be1c727ff"
+    },
+    {
+      "bytes": 26220,
+      "name": "TRC2-8-e12246-g005.jpg",
+      "sha256": "d7841b29d9f18b7be3802f7d4bc94c0c61d6c8150d5ebca7893bbc77a1169c34"
+    },
+    {
+      "bytes": 75234,
+      "name": "TRC2-8-e12246-s001.xlsx",
+      "sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147"
+    },
+    {
+      "bytes": 57511,
+      "name": "TRC2-8-e12246-s002.pdf",
+      "sha256": "95009e6e6d24a342f99a2a6eb8fef490ade989f5ac0e2cc68ed58da8a54994fb"
+    },
+    {
+      "bytes": 41429,
+      "name": "TRC2-8-e12246-s003.xlsx",
+      "sha256": "0ac6d71290c16091fe6a884e75a7dd7874530f70d74d84d1a3c2348d0a7313e5"
+    },
+    {
+      "bytes": 18608,
+      "name": "TRC2-8-e12246-s004.xlsx",
+      "sha256": "e71761091bcdc0cc709874b7cf5fcb1b982222b1fd7a717f8c7633b6618e8cbf"
+    },
+    {
+      "bytes": 3797,
+      "name": "manifest.json",
+      "sha256": "1f2c4069c40909f309e988835a8da6be00cd9b1bdfca2cfe73098ae98e5530dc"
+    },
+    {
+      "bytes": 7567,
+      "name": "source-evidence__metadata.json",
+      "sha256": "8f63d1f6a539a8c1118b26b1143cd03f2ab191a34514320b254c62691b8322ef"
+    },
+    {
+      "bytes": 6962,
+      "name": "source-evidence__provenance.json",
+      "sha256": "7460a798df95acc43a82ac2a7f9ead9fa0f2cdc0f83be210ff36517d233a9bc9"
+    },
+    {
+      "bytes": 4789,
+      "name": "source-evidence__source-manifest.csv",
+      "sha256": "9fcb208779567bf896a20f84d9b59b59c462b55f28393d14f0e5140d947815ac"
+    }
+  ],
+  "inputs/lee2026": [
+    {
+      "bytes": 25181571,
+      "name": "Lee2026_Nature_cGAS-STING_microglial-amyloid-clearance.pdf",
+      "sha256": "7a7ad0f69090e7342fe87ee6f68eea9f449e3acc547d9839fb5ec642f43d658e"
+    },
+    {
+      "bytes": 1142,
+      "name": "manifest.json",
+      "sha256": "adf883ee7ecc2f4786bee38ab47573ef4a9d8925f8b3689e71823b9186379d6a"
+    },
+    {
+      "bytes": 191874,
+      "name": "processed__lee2026.pages.jsonl",
+      "sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079"
+    },
+    {
+      "bytes": 103148,
+      "name": "supplements__lee2026__Lee2026_reporting-summary.pdf",
+      "sha256": "0274595fb3ecb49304b441ac15a414f71b177a602928755d0cb5ccf9539bb3a0"
+    },
+    {
+      "bytes": 3672335,
+      "name": "supplements__lee2026__Lee2026_supplementary-information.pdf",
+      "sha256": "ff86f4073cb56e018f931328f6ebc840631a2b4282fd861cdd0b78f0acb30f06"
+    }
+  ]
+}

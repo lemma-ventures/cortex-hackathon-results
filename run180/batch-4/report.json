@@ -1,0 +1,102 @@
+{
+  "complete": true,
+  "cost_note": "Reservations are upper bounds, not billed cost. A cleaned-up stage keeps what its Shield audit committed, including the full hold of any reply without a bill.",
+  "deadline": "2026-12-14T10:30:00-08:00",
+  "experiment_mode": "discovery",
+  "kind": "experiment_batch_report",
+  "mode": "live_execution",
+  "plan_sha256": "3598d6510c5644008a87643b5c54ca593765cf6f9c9ed563b2491601646b77a9",
+  "reserved_cents": 1103,
+  "schema_version": 1,
+  "scientific_acceptance": false,
+  "stages": {
+    "RUN-00": {
+      "reason": "Consumed pinned, accepted qualification evidence.",
+      "status": "succeeded"
+    },
+    "RUN-01": {
+      "boot": "{ sec = 1795119808, usec = 472811 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 1103,
+      "ended_at": "2026-12-14T13:02:19.872562+00:00",
+      "pid": 59931,
+      "reason": "Executor exited 2; no paid retry.",
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-4/RUN-01/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T12:35:27.784196+00:00",
+      "status": "failed"
+    },
+    "RUN-02": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-03": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-04": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-05": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-06": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-07": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-08": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-09": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-10": {
+      "accounting": null,
+      "boot": "{ sec = 1795119808, usec = 472811 } Thu Nov 19 12:23:28 2026",
+      "ended_at": "2026-12-14T13:02:20.948766+00:00",
+      "pid": 81298,
+      "reason": "Verified execution output; human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-4/RUN-10/result.json",
+        "sha256": "18d411873e873463f8279acea18dde01ee7134a4f3536930a4dac99885641479"
+      },
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-4/RUN-10/request.json",
+      "reserved_cents": 0,
+      "started_at": "2026-12-14T13:02:20.735835+00:00",
+      "status": "succeeded"
+    },
+    "RUN-FIG": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-P1": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-P2": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-P3": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-PLAY": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-REP": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    }
+  },
+  "total_cents": 4000,
+  "updated_at": "2026-12-14T13:02:20.976744+00:00"
+}

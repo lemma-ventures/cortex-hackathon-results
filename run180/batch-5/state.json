@@ -1,0 +1,114 @@
+{
+  "cleanup_failed": false,
+  "finished_at": "2026-12-14T14:02:33.068071+00:00",
+  "plan_sha256": "826b3cd6cd26a631b1033dc668163e42f187b8fdb01c334b91228d5b4dd35026",
+  "rehearsal": false,
+  "reserved_cents": 888,
+  "schema_version": 1,
+  "stages": {
+    "RUN-00": {
+      "reason": "Consumed pinned, accepted qualification evidence.",
+      "status": "succeeded"
+    },
+    "RUN-01": {
+      "accounting": {
+        "committed_usd": "4.356951875",
+        "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+        "requests": 52
+      },
+      "boot": "{ sec = 1795119808, usec = 472811 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 436,
+      "ended_at": "2026-12-14T13:35:38.744426+00:00",
+      "pid": 91733,
+      "reason": "Verified execution output; human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-5/RUN-01/result.json",
+        "sha256": "4aaf18c806722996059b788ba02d0383319fd6a3b9cbe90966638ca6b5e8e112"
+      },
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-5/RUN-01/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T13:11:02.904294+00:00",
+      "status": "succeeded"
+    },
+    "RUN-02": {
+      "boot": "{ sec = 1795119808, usec = 472811 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 452,
+      "ended_at": "2026-12-14T14:02:31.966772+00:00",
+      "pid": 11544,
+      "reason": "Executor exited 2; no paid retry.",
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-5/RUN-02/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T13:35:39.591359+00:00",
+      "status": "failed"
+    },
+    "RUN-03": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-04": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-05": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-06": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-07": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-08": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-09": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-10": {
+      "accounting": null,
+      "boot": "{ sec = 1795119808, usec = 472811 } Thu Nov 19 12:23:28 2026",
+      "ended_at": "2026-12-14T14:02:33.017129+00:00",
+      "pid": 32498,
+      "reason": "Verified execution output; human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-5/RUN-10/result.json",
+        "sha256": "2c482eb88a6b998284735c98980150f4d907d639b92ec8d86e6bff2b937050f8"
+      },
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-5/RUN-10/request.json",
+      "reserved_cents": 0,
+      "started_at": "2026-12-14T14:02:32.796859+00:00",
+      "status": "succeeded"
+    },
+    "RUN-FIG": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-P1": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-P2": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-P3": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-PLAY": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-REP": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    }
+  },
+  "started_at": "2026-12-14T13:11:02.900939+00:00",
+  "updated_at": "2026-12-14T14:02:33.069153+00:00"
+}

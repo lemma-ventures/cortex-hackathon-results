@@ -1,0 +1,426 @@
+{
+  "benchmark_scored": false,
+  "independently_accepted": false,
+  "kind": "exploratory_findings",
+  "limitations": [
+    "Exploratory matches; no predefined reference answers or benchmark score.",
+    "Data gaps and unsuccessful agents are not evidence of absence.",
+    "No claim of team superiority without a matched single-agent baseline.",
+    "Scientific and disclosure review are pending."
+  ],
+  "missing_or_failed": {
+    "RUN-08": {
+      "boot": "{ sec = 1795119808, usec = 391371 } Thu Nov 19 12:23:28 2026",
+      "ended_at": "2026-12-14T15:44:33.502491+00:00",
+      "pid": 26867,
+      "reason": "Executor exited 2; no paid retry.",
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-6/RUN-08/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T15:44:29.780210+00:00",
+      "status": "failed"
+    },
+    "RUN-FIG": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-REP": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    }
+  },
+  "mode": "live_execution",
+  "reports": {
+    "RUN-01": {
+      "artifact_sha256": "154343cbd6630f142d5046739c7d5f9f5e082e17f76a8391a9fdfe235eab19a4",
+      "evidence": {
+        "candidate": {
+          "shortlist": [
+            {
+              "action": "antagonism",
+              "compound_id": "UNC10220544A",
+              "compound_name": "Bemcentinib",
+              "support": "inferred",
+              "target": "AXL (ENSG00000167601)"
+            }
+          ]
+        },
+        "claims": [
+          {
+            "locator": "PDF p.4, Fig.2c-d",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "Axl was among genes with age-by-genotype expression increases in 5xFAD microglia.",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF p.6, Fig.3b-g",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 (15 mg/kg, 3 times weekly, 4 months) improved spatial memory and reduced A\u03b2 plaques in aged 5xFAD mice.",
+            "support": "observed"
+          },
+          {
+            "locator": "Annotation row 14, AB,AF,N",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "Bemcentinib is an annotated AXL antagonist (14 nM); disease benefit is predicted, not tested by Lee.",
+            "support": "observed"
+          },
+          {
+            "locator": "Assay row 16, G,H,N,O",
+            "source_sha256": "0ac6d71290c16091fe6a884e75a7dd7874530f70d74d84d1a3c2348d0a7313e5",
+            "statement": "At 10 \u03bcM, bemcentinib HMC3/BV2 cell counts were 56.4%/2.83% and myelin phagocytosis 0.81%/0% of control.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "sources": "Lee; Informer paper/supplements",
+          "status": "complete"
+        },
+        "disposition": "result",
+        "schema_version": 1,
+        "stage": "RUN-01",
+        "uncertainties": [
+          "No direct cGAS/STING/MEF2C/IRF3 tool found. AXL match is associative; cytotoxicity limits use. Other overlaps lacked directional validation."
+        ]
+      }
+    },
+    "RUN-02": {
+      "artifact_sha256": "46de908a0aa06a7ed58cf83cda2efe61f3428a21d1656d97bf5609fcade6df69",
+      "evidence": {
+        "candidate": {
+          "action": "unknown",
+          "compound_id": "UNC10302867A",
+          "compound_name": "MRT67307",
+          "support": "myelin-phagocytosis resemblance only",
+          "target": "MARK4"
+        },
+        "claims": [
+          {
+            "locator": "pdf_page 2",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "Lee2026 describes TBK1-IRF3/NF-kB downstream of cGAS-STING and H-151 as a STING antagonist.",
+            "support": "observed"
+          },
+          {
+            "locator": "AB-C rows3-174; rows93-94",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "Of 171 compounds, none lists CGAS/MB21D1, STING1/TMEM173, TBK1, IRF3, MEF2A/C or H-151; MRT67307 lists MARK4, direction Unknown and dosing N/A.",
+            "support": "observed"
+          },
+          {
+            "locator": "sheet row10 G,H,N,O",
+            "source_sha256": "0ac6d71290c16091fe6a884e75a7dd7874530f70d74d84d1a3c2348d0a7313e5",
+            "statement": "MRT67307 at 10uM gave phagocytosis 290.0% (HMC3) and 282.0% (BV2) of control; BV2 cell count was 17.6%.",
+            "support": "observed"
+          },
+          {
+            "locator": "p.1",
+            "source_sha256": "95009e6e6d24a342f99a2a6eb8fef490ade989f5ac0e2cc68ed58da8a54994fb",
+            "statement": "The Informer assay measured pHrodo-myelin uptake, not amyloid-beta, at one 10uM concentration using duplicate averages.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "compounds": 171,
+          "informer": "all files read",
+          "large_pdfs": "size-limited",
+          "paper_pages": 35
+        },
+        "disposition": "result",
+        "schema_version": 1,
+        "stage": "RUN-02",
+        "uncertainties": [
+          "No direct binding/STING action; unknown direction and BV2 toxicity preclude confirmation."
+        ]
+      }
+    },
+    "RUN-05": {
+      "artifact_sha256": "02f19002bc1ab947851e9082d8702932118bff8acf891c474a1924ba4d6777e9",
+      "evidence": {
+        "candidate": null,
+        "claims": [
+          {
+            "locator": "PDF pp.8,13",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "Lee identifies H-151 as a STING inhibitor (inh-h151) and diABZI as a STING agonist (tlrl-diabzi).",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF pp.8-9; Fig.5m",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "diABZI reduced A\u03b2 uptake; H-151 preserved uptake in SIM-A9 and WT human iMGs, but not MEF2C-KO iMGs.",
+            "support": "observed"
+          },
+          {
+            "locator": "Annotation rows3-173; cols C,AB",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "All 171 annotation rows lack H-151, diABZI and STING/TMEM173 in name and gene fields; no annotated match is supported.",
+            "support": "observed"
+          },
+          {
+            "locator": "Annotation row94; cols B,C,AB,U,W,Y",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "MRT67307/UNC10302867A is MARK4-annotated, with mouse cytotoxicity and human/mouse phagocytosis-stimulation flags at 10 \u00b5M.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "annotation": "171/171 rows",
+          "other": "XML/assay checked",
+          "oversized_pdfs_not_fetched": 2,
+          "paper": "34 pages; targeted reading"
+        },
+        "disposition": "abstain",
+        "schema_version": 1,
+        "stage": "RUN-05",
+        "uncertainties": [
+          "MRT67307 phenotype is not a STING target/action match.",
+          "No paper structures; unlabelled identity is not excluded.",
+          "XLSX cached cells parsed locally after helper failure."
+        ]
+      }
+    },
+    "RUN-06": {
+      "artifact_sha256": "18e049836ebb6121654dfce612fff45d823f080ab2f06bf7938c526bec2cf32a",
+      "evidence": {
+        "candidate": null,
+        "claims": [
+          {
+            "locator": "pp.6,8-11,13",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "QUALIFY: H-151/inh-h151 and phenotypes supported; structure, binding, potency/selectivity and exposure unreported.",
+            "submission_id": "675af95291c029f6",
+            "support": "inferred"
+          },
+          {
+            "locator": "Annotation rows 3-173, C,D,F,AB",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "ACCEPT abstention: no H-151/STING/diABZI strings; unlabelled equivalents remain possible.",
+            "submission_id": "7e055019c3cac01c",
+            "support": "observed"
+          },
+          {
+            "locator": "Annotation rows 3-173, C,D,F,AB",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "QUALIFY: no H-151/STING name among 171 SMILES records; structural absence is unproven.",
+            "submission_id": "2842babfb739dbcb",
+            "support": "inferred"
+          },
+          {
+            "locator": "sections 3.4 and 4",
+            "source_sha256": "3029ad3dbe7d2bb1c75829aea44f42336fe06dce0a699e79fa05e40e7ed6a303",
+            "statement": "Informer phagocytosis had cytotoxicity/fluorescence confounds; compounds were not validated selective probes.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "informer_records": 171,
+          "large_unfetched": 2,
+          "missing": 0,
+          "proposal_abstentions": 1,
+          "submissions": 3
+        },
+        "disposition": "abstain",
+        "schema_version": 1,
+        "stage": "RUN-06",
+        "uncertainties": [
+          "No H-151 structure/stereochemistry or exposure; structural comparison impossible.",
+          "Systemic dosing is not microglia-autonomous (Lee p.11)."
+        ]
+      }
+    },
+    "RUN-07": {
+      "artifact_sha256": "5abf6f71a8369174ec362cebb1871cc71551dd3fb2a89dc0c45b173a4768596a",
+      "evidence": {
+        "candidate": {
+          "shortlist": [
+            {
+              "action": "inhibitor",
+              "compound_id": "InvivoGen:inh-h151",
+              "compound_name": "H-151",
+              "support": "qualified pathway-level; binding unknown",
+              "target": "STING"
+            }
+          ]
+        },
+        "claims": [
+          {
+            "locator": "pp.6-11,13; Figs.3-5",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "QUALIFY: OLM/plaque and uptake effects support STING inhibition; ORM was null, and binding/selectivity and microglia-autonomous in vivo action are unproven.",
+            "submission_id": "675af95291c029f6",
+            "support": "inferred"
+          },
+          {
+            "locator": "pp.8-10,13; Figs.4-5",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "REJECT abstention: catalog identity, STING-inhibitor labelling and diABZI-responsive uptake support a qualified H-151/STING match without structure.",
+            "submission_id": "7e055019c3cac01c",
+            "support": "inferred"
+          },
+          {
+            "locator": "pp.6-11; Figs.3-5",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "ACCEPT: calibrated pathway-level match; OLM/plaque benefit but ORM null, MEF2C-dependent uptake and systemic/other-cell caveats are reported.",
+            "submission_id": "2842babfb739dbcb",
+            "support": "inferred"
+          }
+        ],
+        "data_coverage": {
+          "missing_in_packet": 0,
+          "packet_submissions": 3,
+          "reviewed": 3,
+          "sources_checked": 5
+        },
+        "disposition": "result",
+        "schema_version": 1,
+        "stage": "RUN-07",
+        "uncertainties": [
+          "No structure/binding/selectivity; systemic dosing permits other-cell mechanisms; no external submission roster."
+        ]
+      }
+    },
+    "RUN-P1": {
+      "artifact_sha256": "0de4c7a9e571588b2c193c79ba10aa3f3478ecab23464b89827910ad829eae4d",
+      "evidence": {
+        "candidate": {
+          "action": "inhibitor",
+          "compound_id": "InvivoGen inh-h151",
+          "compound_name": "H-151",
+          "support": "observed pathway and amyloid phenotypes; binding unknown",
+          "target": "STING"
+        },
+        "claims": [
+          {
+            "locator": "PDF p.13, Methods",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 is identified as a STING inhibitor, InvivoGen inh-h151.",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF p.8, Results",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 blocked diABZI-induced IFN genes and preserved A\u03b2 uptake in SIM-A9 cells.",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF p.6, Results",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "In aged 5xFAD mice H-151 improved OLM and reduced plaques; ORM was not significantly changed.",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF p.9, Results",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 preserved A\u03b2 uptake in WT but not MEF2C-KO human iMGs.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "lee_pages_read": 34,
+          "note": "Large PDFs not fetched; no Informer H-151/STING record.",
+          "papers_read": 2,
+          "sheets_read": 2
+        },
+        "disposition": "result",
+        "schema_version": 1,
+        "stage": "RUN-P1",
+        "uncertainties": [
+          "Structure/CAS, potency, selectivity and direct binding are unreported; MEF2C is downstream.",
+          "Systemic dosing cannot exclude peripheral/other-cell effects (Lee p.11)."
+        ]
+      }
+    },
+    "RUN-P2": {
+      "artifact_sha256": "c6fac2b2095beb8a5f5388c5875b241ed810d3085b83aecbd53252f7f9825452",
+      "evidence": {
+        "candidate": {
+          "action": "inhibitor",
+          "compound_id": "InvivoGen:inh-h151",
+          "compound_name": "H-151",
+          "support": "observed",
+          "target": "STING"
+        },
+        "claims": [
+          {
+            "locator": "PDF pp.6-7; Fig.3",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 improved spatial memory and reduced A\u03b2 plaque area/size in aged 5xFAD mice.",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF pp.8-9; Fig.4; Ext.Data Fig.8k-m",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 blocked diABZI-induced IFN genes and IRF3 binding, preserved MEF2 binding, and maintained FITC-A\u03b2 uptake in SIM-A9 cells.",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF pp.9-10; Fig.5m",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 preserved A\u03b2 uptake in WT human iPSC-derived microglia but not in isogenic MEF2C-knockout cells.",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF p.13, Methods",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "Methods identify H-151 as InvivoGen inh-h151; cell assays used 10 \u00b5M H-151 pretreatment before 10 \u00b5M diABZI.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "scope": "Lee2026 and Informer",
+          "sources_read": 5
+        },
+        "disposition": "result",
+        "schema_version": 1,
+        "stage": "RUN-P2",
+        "uncertainties": [
+          "No H-151 structure/CAS was supplied; identity is name/catalog only. Systemic dosing does not prove microglia-autonomous action."
+        ]
+      }
+    },
+    "RUN-P3": {
+      "artifact_sha256": "808849cca21fe134933a366cea5baf80804729aa399df6b522cef1a7655a4ef8",
+      "evidence": {
+        "candidate": null,
+        "claims": [
+          {
+            "locator": "PDF p.13; processed text searched",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "Methods identify H-151 only by vendor/catalog; processed text gives no structure, salt/prodrug status or selectivity panel.",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF pp.6,9-10; Figs.3,5m",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 improved OLM and lowered amyloid in aged 5xFAD mice; it preserved A\u03b2 uptake in WT but not MEF2C-KO human iMGs.",
+            "support": "observed"
+          },
+          {
+            "locator": "Annotation sheet rows 3-173, cols C,D,F,AB",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "No H-151, diABZI, STING or TMEM173 string occurs in the 171 Informer compound records.",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF p.1, Experimental details",
+            "source_sha256": "95009e6e6d24a342f99a2a6eb8fef490ade989f5ac0e2cc68ed58da8a54994fb",
+            "statement": "Informer assays were 10 \u03bcM duplicate-average pHrodo-myelin uptake/viability in HMC3/BV2 cells, not A\u03b2 uptake.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "informer_compounds": 171,
+          "large_unfetched": 2,
+          "lee_text": "34 pages"
+        },
+        "disposition": "abstain",
+        "schema_version": 1,
+        "stage": "RUN-P3",
+        "uncertainties": [
+          "No verified H-151 structure means an unlabelled equivalent is not excluded; resemblance would not establish mechanism.",
+          "Systemic H-151 does not establish microglia-autonomous action (Lee PDF p.11)."
+        ]
+      }
+    }
+  },
+  "schema_version": 1
+}

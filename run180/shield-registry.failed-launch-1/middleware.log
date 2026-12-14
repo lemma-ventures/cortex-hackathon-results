@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/shield.py", line 253, in <module>
+    main()
+  File "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/shield.py", line 235, in main
+    native.rpc.add_SupervisorMiddlewareServicer_to_server(service, server)
+  File "/Users/martynharler/.captaincode/shield-openshell/generated/supervisor_middleware_pb2_grpc.py", line 155, in add_SupervisorMiddlewareServicer_to_server
+    servicer.EvaluateWebSocketSession,
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Multiplexer' object has no attribute 'EvaluateWebSocketSession'

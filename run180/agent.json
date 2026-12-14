@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "kind": "mcp01_agent",
+  "id": "captain-opencode",
+  "stub": false,
+  "image": "127.0.0.1:5001/scripps-discovery@sha256:5846af66aea62738dcd9b414fff0f4a368d798adb82f1e94e751c335d932d5fe",
+  "binaries": [
+    "/usr/local/bin/opencode"
+  ],
+  "source": null,
+  "host_exec": {
+    "worker": "examples/openshell-pilot/sandbox_worker.py",
+    "profile": "anthropic-opus",
+    "revision": "a6c517c910098c4b84e7813be9dd7b7cba6bc74d"
+  },
+  "argv": [
+    "captain_worker_host.py"
+  ]
+}

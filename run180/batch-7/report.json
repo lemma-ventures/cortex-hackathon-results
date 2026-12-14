@@ -1,0 +1,94 @@
+{
+  "complete": false,
+  "cost_note": "Reservations are upper bounds, not billed cost. A cleaned-up stage keeps what its Shield audit committed, including the full hold of any reply without a bill.",
+  "deadline": "2026-12-14T13:00:00-08:00",
+  "experiment_mode": "discovery",
+  "kind": "experiment_batch_report",
+  "mode": "live_execution",
+  "plan_sha256": "7205d81bfc8bdfae675810b805894a4d961016f0abeac6c4a907f7793268ec4c",
+  "reserved_cents": 1567,
+  "schema_version": 1,
+  "scientific_acceptance": false,
+  "stages": {
+    "RUN-00": {
+      "reason": "Consumed pinned, accepted qualification evidence.",
+      "status": "succeeded"
+    },
+    "RUN-01": {
+      "accounting": {
+        "committed_usd": "0.6663785",
+        "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+        "requests": 43
+      },
+      "boot": "{ sec = 1795119808, usec = 391371 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 67,
+      "ended_at": "2026-12-14T16:14:17.319952+00:00",
+      "pid": 50938,
+      "reason": "Verified execution output; human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-7/RUN-01/result.json",
+        "sha256": "d9aa07aa1bb214efb58e200816498569437bc7b4a5ec91cd8b51c52e1484eb9c"
+      },
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-7/RUN-01/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T16:03:43.144530+00:00",
+      "status": "succeeded"
+    },
+    "RUN-02": {
+      "boot": "{ sec = 1795119808, usec = 391371 } Thu Nov 19 12:23:28 2026",
+      "pid": 61541,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-7/RUN-02/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T16:14:18.349736+00:00",
+      "status": "running"
+    },
+    "RUN-03": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-04": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-05": {
+      "status": "pending"
+    },
+    "RUN-06": {
+      "status": "pending"
+    },
+    "RUN-07": {
+      "status": "pending"
+    },
+    "RUN-08": {
+      "status": "pending"
+    },
+    "RUN-09": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-10": {
+      "status": "pending"
+    },
+    "RUN-FIG": {
+      "status": "pending"
+    },
+    "RUN-P1": {
+      "status": "pending"
+    },
+    "RUN-P2": {
+      "status": "pending"
+    },
+    "RUN-P3": {
+      "status": "pending"
+    },
+    "RUN-PLAY": {
+      "reason": "Optional stage disabled in the frozen plan.",
+      "status": "skipped"
+    },
+    "RUN-REP": {
+      "status": "pending"
+    }
+  },
+  "total_cents": 12000,
+  "updated_at": "2026-12-14T16:14:18.356792+00:00"
+}

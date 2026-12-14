@@ -1,0 +1,14 @@
+{
+  "python": "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+  "captain_dir": "/Users/martynharler/repos/lemma/run180/captain",
+  "host_tools_dir": "/Users/martynharler/repos/lemma/run180/scripps-host",
+  "lane": "/Users/martynharler/repos/lemma/run180/scripps-host/infra/irods/mcp/openshell/model/lanes/openrouter-kimi-fireworks.json",
+  "agent": "/Users/martynharler/repos/lemma/run180/private/agent.json",
+  "delegator": "/Users/martynharler/.config/scripps-mcp/delegator",
+  "shield_state": "/Users/martynharler/.captaincode/shield-openshell",
+  "shield_registry": "/Users/martynharler/repos/lemma/run180/private/shield-registry-7",
+  "gateway_registration": "/Users/martynharler/.config/openshell/gateway.d/captain-shield.toml",
+  "shield_host": "192.168.7.51",
+  "shield_port": 18901,
+  "gateway_id": "openshell"
+}

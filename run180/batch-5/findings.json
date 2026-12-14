@@ -1,0 +1,161 @@
+{
+  "benchmark_scored": false,
+  "independently_accepted": false,
+  "kind": "exploratory_findings",
+  "limitations": [
+    "Exploratory matches; no predefined reference answers or benchmark score.",
+    "Data gaps and unsuccessful agents are not evidence of absence.",
+    "No claim of team superiority without a matched single-agent baseline.",
+    "Scientific and disclosure review are pending."
+  ],
+  "missing_or_failed": {
+    "RUN-02": {
+      "boot": "{ sec = 1795119808, usec = 472811 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 452,
+      "ended_at": "2026-12-14T14:02:31.966772+00:00",
+      "pid": 11544,
+      "reason": "Executor exited 2; no paid retry.",
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-5/RUN-02/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T13:35:39.591359+00:00",
+      "status": "failed"
+    },
+    "RUN-05": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-06": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-07": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-08": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-FIG": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-P1": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-P2": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-P3": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    },
+    "RUN-REP": {
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
+    }
+  },
+  "mode": "live_execution",
+  "reports": {
+    "RUN-01": {
+      "artifact_sha256": "ab4422ff851838e2a8cf9e0f4d049afa10fa05ff816cd5fbdd077073323d36fd",
+      "evidence": {
+        "candidate": {
+          "action": "inhibition",
+          "compound_id": "InvivoGen inh-h151",
+          "compound_name": "H-151",
+          "shortlist": [
+            {
+              "action": "inhibition",
+              "compound_id": "InvivoGen inh-h151",
+              "compound_name": "H-151",
+              "support": "observed",
+              "target": "STING"
+            },
+            {
+              "action": "unknown; myelin-phagocytosis stimulation at 10 \u00b5M",
+              "compound_id": "UNC10302867A",
+              "compound_name": "MRT67307",
+              "support": "observed phenotype; STING/A\u03b2 relevance unproven",
+              "target": "MARK4 (ENSG00000007047; annotation only)"
+            }
+          ],
+          "support": "observed",
+          "target": "STING"
+        },
+        "claims": [
+          {
+            "locator": "pdf_page 6 Results/Fig.3; pdf_pages 6\u20138 Fig.4; pdf_page 13 Methods",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "species": "mouse",
+            "statement": "Age/A\u03b2 activated microglial cGAS\u2013STING/IRF3 programmes. H-151 (15 mg/kg i.p., 3 times/week, 4 months) improved spatial memory and reduced A\u03b2 plaques/microglial reactivity in aged 5xFAD mice; it increased A\u03b2-clearance programmes including Lpl/Trem2/Itgax.",
+            "support": "observed"
+          },
+          {
+            "locator": "pdf_pages 8\u201310 Figs.4\u20135; pdf_pages 17\u201318 Methods; pdf_page 28 Extended Data Fig.9",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "species": "mouse and human",
+            "statement": "In SIM-A9, 10 \u00b5M H-151 2 h then 10 \u00b5M diABZI preserved FITC-A\u03b21\u201342 uptake and opposed diABZI-induced IRF3 binding/MEF2A/C loss. Human AD microglia had nuclear IRF3\u2191/MEF2C\u2193. H-151 preserved A\u03b2 uptake in WT but not MEF2C-KO human iMGs (10 \u00b5M 6 h; 0.2 \u00b5M diABZI overnight).",
+            "support": "observed"
+          },
+          {
+            "locator": "s003.xlsx row 13; s001.xlsx rows 3\u2013173 and 93\u201394",
+            "related_evidence": [
+              {
+                "locator": "s001.xlsx target fields AB\u2013AC and rows 93\u201394",
+                "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147"
+              },
+              {
+                "locator": "PMC9019904.xml Results thresholds/MRT67307",
+                "source_sha256": "3029ad3dbe7d2bb1c75829aea44f42336fe06dce0a699e79fa05e40e7ed6a303"
+              }
+            ],
+            "source_sha256": "0ac6d71290c16091fe6a884e75a7dd7874530f70d74d84d1a3c2348d0a7313e5",
+            "statement": "No direct Informer target match was found in all 171 rows for cGAS/STING/MEF2/IRF3/TBK1/IKBKE. MRT67307 is MARK4-annotated (potency <52 nM; action unknown); at 10 \u00b5M phagocytosis was 290.00% HMC3/281.96% BV2, but BV2 cell count 17.56% (HMC3 81.11%), so mouse stimulation is cytotoxicity-confounded and A\u03b2/STING were untested.",
+            "support": "observed"
+          },
+          {
+            "locator": "pdf_page 11 Discussion",
+            "related_evidence": [
+              {
+                "locator": "s003.xlsx rows 133 and 107",
+                "source_sha256": "0ac6d71290c16091fe6a884e75a7dd7874530f70d74d84d1a3c2348d0a7313e5"
+              },
+              {
+                "locator": "PMC9019904.xml final phagocytosis paragraph",
+                "source_sha256": "3029ad3dbe7d2bb1c75829aea44f42336fe06dce0a699e79fa05e40e7ed6a303"
+              }
+            ],
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "TBOPP was excluded (HMC3 146.88% below >150%; BV2 cytotoxic); UNC2025C inhibited phagocytosis with cytotoxicity. Lee cautions that systemic H-151 may involve other cells, 5xFAD is not full sporadic AD, and clinical efficacy is unproven.",
+            "support": "speculative"
+          }
+        ],
+        "data_coverage": {
+          "case_discovery": "Target scan and raw-row review of MRT67307, TBOPP, UNC2025.",
+          "sources_read": [
+            "Lee processed 35 pages",
+            "PMC9019904.xml",
+            "s001.xlsx all compounds",
+            "s002.pdf assay methods",
+            "s003.xlsx named cases"
+          ],
+          "too_large_not_fetched": [
+            "Lee primary PDF",
+            "Lee supplementary-information PDF"
+          ]
+        },
+        "disposition": "result",
+        "schema_version": 1,
+        "stage": "RUN-01",
+        "uncertainties": [
+          "MRT67307 is phenotypic-only; myelin uptake does not establish A\u03b2 clearance or STING/MARK4 action.",
+          "H-151 target engagement was not directly assayed. Large Lee PDFs were not fetched as instructed."
+        ]
+      }
+    }
+  },
+  "schema_version": 1
+}

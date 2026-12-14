@@ -1,0 +1,15 @@
+{
+  "deadline": 1797272610.0,
+  "entries": {
+    "0cfd32b8-535a-4bd2-8407-fb4035ad92a0": {
+      "active": false,
+      "cents": 1103,
+      "deadline": 1797253527.784039,
+      "requests": 120,
+      "stage": "RUN-01"
+    }
+  },
+  "plan_sha256": "3598d6510c5644008a87643b5c54ca593765cf6f9c9ed563b2491601646b77a9",
+  "schema_version": 1,
+  "total_cents": 4000
+}
