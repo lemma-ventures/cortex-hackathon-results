@@ -16,11 +16,18 @@
       "stage": "RUN-P3"
     },
     "0ad0702a-7ad3-4dec-b842-f366baf7dc66": {
-      "active": true,
-      "cents": 1500,
+      "active": false,
+      "cents": 24,
       "deadline": 1797293469.120773,
       "requests": 120,
       "stage": "RUN-07"
+    },
+    "0bc4b9c7-ede7-4697-8edb-134be4b029cb": {
+      "active": true,
+      "cents": 1500,
+      "deadline": 1797293849.750966,
+      "requests": 120,
+      "stage": "RUN-08"
     },
     "2d92cc54-1f6a-4bc4-9654-85724ece6252": {
       "active": false,
@@ -44,8 +51,8 @@
       "stage": "RUN-02"
     },
     "7b763870-eb0d-4d9b-bd41-f0fbe6bbc5e5": {
-      "active": true,
-      "cents": 1500,
+      "active": false,
+      "cents": 23,
       "deadline": 1797293469.110611,
       "requests": 120,
       "stage": "RUN-06"
