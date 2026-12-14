@@ -9,19 +9,16 @@
     "Scientific and disclosure review are pending."
   ],
   "missing_or_failed": {
-    "RUN-08": {
-      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
-      "pid": 97738,
-      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-08/request.json",
-      "reserved_cents": 1500,
-      "started_at": "2026-12-14T23:47:29.751210+00:00",
-      "status": "running"
-    },
     "RUN-10": {
       "status": "pending"
     },
     "RUN-FIG": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 2760,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-FIG/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T23:53:07.955203+00:00",
+      "status": "running"
     },
     "RUN-REP": {
       "status": "pending"
@@ -280,6 +277,60 @@
         "uncertainties": [
           "H-151 structure, binding, potency, selectivity and target engagement are unverified.",
           "Systemic dosing leaves non-microglial effects unresolved; 5xFAD lacks sporadic AD/tau complexity (Lee p11)."
+        ]
+      }
+    },
+    "RUN-08": {
+      "artifact_sha256": "d9fff8f48bf7f204931782a45b0138de10e4e1d41adc067a53923b63e3e389d5",
+      "evidence": {
+        "candidate": {
+          "shortlist": [
+            {
+              "action": "inhibitor",
+              "compound_id": "InvivoGen:inh-h151",
+              "compound_name": "H-151",
+              "support": "qualified functional; no catalogue match",
+              "target": "STING"
+            }
+          ]
+        },
+        "claims": [
+          {
+            "locator": "claims[0-2];shortlist[0]",
+            "source_sha256": "c31df7d84cc82318828532975bcb8d9b4e2b9fd4df770d53d43169b1b3b4f44e",
+            "statement": "RUN-06: qualify 99570e/fb4716; reject 518da0 abstention (Methods names H-151).",
+            "submission_id": "99570e58321e1791;fb471674fe713405;518da00086331d11",
+            "support": "observed"
+          },
+          {
+            "locator": "claims[0-3]",
+            "source_sha256": "ed828667bea988fb1ff384b79f5a73b8f1bf617f904c3d9d7c8a0328aee783a7",
+            "statement": "RUN-07: qualify 99570e/fb4716; accept 518da0 abstention (no exact Informer match).",
+            "submission_id": "99570e58321e1791;fb471674fe713405;518da00086331d11",
+            "support": "observed"
+          },
+          {
+            "locator": "rows 3-173;B,C,AB",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "No H-151/inh-h151/STING/TMEM173/diABZI in 171 records; exact catalogue match excluded.",
+            "submission_id": "518da00086331d11",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "duplicates": 3,
+          "informer": 171,
+          "missing": 0,
+          "packet_rows": 6,
+          "reviews": 2,
+          "submissions": 3
+        },
+        "disposition": "limited",
+        "schema_version": 1,
+        "stage": "RUN-08",
+        "uncertainties": [
+          "No structure, binding, potency, selectivity or exposure; systemic dosing confounds attribution. Catalogue absence is local.",
+          "Falsify: LC-MS/NMR; STING engagement/dose-response; selectivity/brain exposure; microglial STING loss; MEF2C-KO uptake."
         ]
       }
     },

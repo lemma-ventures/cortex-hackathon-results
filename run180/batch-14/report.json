@@ -6,7 +6,7 @@
   "kind": "experiment_batch_report",
   "mode": "live_execution",
   "plan_sha256": "156fae57a69b9e99556e6bd2d02b02f1db8ea2918693e934313156fce13aa48c",
-  "reserved_cents": 3108,
+  "reserved_cents": 3135,
   "schema_version": 1,
   "scientific_acceptance": false,
   "stages": {
@@ -123,12 +123,24 @@
       "status": "abstained"
     },
     "RUN-08": {
+      "accounting": {
+        "committed_usd": "0.2611838",
+        "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+        "requests": 31
+      },
       "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 27,
+      "ended_at": "2026-12-14T23:53:06.450350+00:00",
       "pid": 97738,
+      "reason": "Verified execution output; its sources did not cover part of the question, see uncertainties. Human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-08/result.json",
+        "sha256": "ef6ec2a9dd04a4efdc25bb9a523d223494a206b3f1ab540b75c13791a6fda208"
+      },
       "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-08/request.json",
       "reserved_cents": 1500,
       "started_at": "2026-12-14T23:47:29.751210+00:00",
-      "status": "running"
+      "status": "succeeded"
     },
     "RUN-09": {
       "reason": "Optional stage disabled in the frozen plan.",
@@ -138,7 +150,12 @@
       "status": "pending"
     },
     "RUN-FIG": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 2760,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-FIG/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T23:53:07.955203+00:00",
+      "status": "running"
     },
     "RUN-P1": {
       "accounting": {
@@ -209,5 +226,5 @@
     }
   },
   "total_cents": 12000,
-  "updated_at": "2026-12-14T23:47:29.759055+00:00"
+  "updated_at": "2026-12-14T23:53:07.965097+00:00"
 }
