@@ -9,14 +9,6 @@
     "Scientific and disclosure review are pending."
   ],
   "missing_or_failed": {
-    "RUN-05": {
-      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
-      "pid": 81422,
-      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-05/request.json",
-      "reserved_cents": 1500,
-      "started_at": "2026-12-14T23:28:32.932438+00:00",
-      "status": "running"
-    },
     "RUN-06": {
       "status": "pending"
     },
@@ -33,13 +25,28 @@
       "status": "pending"
     },
     "RUN-P1": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 85241,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-P1/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T23:33:10.401449+00:00",
+      "status": "running"
     },
     "RUN-P2": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 85243,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-P2/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T23:33:10.409503+00:00",
+      "status": "running"
     },
     "RUN-P3": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 85245,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-P3/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T23:33:10.416341+00:00",
+      "status": "running"
     },
     "RUN-REP": {
       "status": "pending"
@@ -141,6 +148,60 @@
         "stage": "RUN-02",
         "uncertainties": [
           "No direct target/binding match. MRT67307 action, Ensembl and direction are blank; BV2 is cytotoxicity-confounded. TBOPP antagonism is only predicted; HMC3 is below >150%. Myelin phagocytosis is not A\u03b2 uptake."
+        ]
+      }
+    },
+    "RUN-05": {
+      "artifact_sha256": "b70dadfd422c7955c6645cbf7411da80b86146b1c8b553b4a49a23b53c253672",
+      "evidence": {
+        "candidate": {
+          "action": "unknown",
+          "compound_id": "UNC10302867A",
+          "compound_name": "MRT67307",
+          "support": "observed",
+          "target": "MARK4"
+        },
+        "claims": [
+          {
+            "locator": "pp.8-9, Fig.4",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "diABZI reduced SIM-A9 A\u03b2 uptake; H-151 preserved uptake and MEF2 binding, supporting STING inhibition.",
+            "support": "observed"
+          },
+          {
+            "locator": "Annotation rows 3-173",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "No STING/TMEM173, cGAS, TBK1, IRF3, MEF2A/C, H-151 or diABZI row; no direct pathway match.",
+            "support": "observed"
+          },
+          {
+            "locator": "Rows 93-94, B,C,AB,AF",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "UNC10302867A/MRT67307 (T5162) is annotated to MARK4; direction blank, action unknown.",
+            "support": "observed"
+          },
+          {
+            "locator": "Row 13, G,H,N,O",
+            "source_sha256": "0ac6d71290c16091fe6a884e75a7dd7874530f70d74d84d1a3c2348d0a7313e5",
+            "statement": "At 10 \u03bcM, HMC3/BV2 myelin uptake was 290.0%/282.0%; cell counts 81.1%/17.6%, confounding BV2.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "annotation_rows": 171,
+          "assay_rows": 174,
+          "compounds": 171,
+          "direct_target_records": 0,
+          "pages_read": 11,
+          "paper_pages": 35,
+          "sources_cited": 3,
+          "sources_fetched": 7
+        },
+        "disposition": "limited",
+        "schema_version": 1,
+        "stage": "RUN-05",
+        "uncertainties": [
+          "Phenotypic candidate only: no direct STING/MEF2 engagement; myelin is not A\u03b2; BV2 is cytotoxicity-confounded."
         ]
       }
     }

@@ -1,0 +1,60 @@
+{
+  "batch_id": "batch-14",
+  "deadline": 1797292990.401147,
+  "directory": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-P1",
+  "experiment_mode": "discovery",
+  "plan_sha256": "156fae57a69b9e99556e6bd2d02b02f1db8ea2918693e934313156fce13aa48c",
+  "predecessors": {},
+  "rehearsal": false,
+  "runtime": {
+    "agent": {
+      "path": "/Users/martynharler/repos/lemma/run180/private/agent.json",
+      "sha256": "0c117c0531737ce825d3703fc52a66f0f1140eead7465ed7e239572443bd2b3f"
+    },
+    "captain_dir": "/Users/martynharler/repos/lemma/run180/captain",
+    "delegator": "/Users/martynharler/.config/scripps-mcp/delegator",
+    "gateway_id": "openshell",
+    "gateway_registration": {
+      "path": "/Users/martynharler/.config/openshell/gateway.d/captain-shield.toml",
+      "sha256": "c9494890097d67c195b705fce217d6b646a4b2a83b846137b40f2ccd1a3d4295"
+    },
+    "host_tools_dir": "/Users/martynharler/repos/lemma/run180/scripps-host",
+    "input_manifests": {
+      "path": "/Users/martynharler/repos/lemma/run180/private/input-manifests.json",
+      "sha256": "dc3399dc17a8dbe276c6481273515226b594e9019b74d802c1c4b26a5158e4d0"
+    },
+    "lane": {
+      "path": "/Users/martynharler/repos/lemma/run180/scripps-host/infra/irods/mcp/openshell/model/lanes/openrouter-kimi-fireworks.json",
+      "sha256": "d2835ad03fd7ab7110d1f9e5b4dd15fb9268f236fac2740020473a8d316c853e"
+    },
+    "python": "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+    "shield_bind": "127.0.0.1",
+    "shield_host": "host.docker.internal",
+    "shield_port": 18901,
+    "shield_registry": "/Users/martynharler/repos/lemma/run180/private/shield-registry-14",
+    "shield_state": "/Users/martynharler/.captaincode/shield-openshell"
+  },
+  "schema_version": 1,
+  "stage": {
+    "cents": 1500,
+    "collections": [
+      "inputs/informer-set",
+      "inputs/lee2026"
+    ],
+    "command": [
+      "/Users/martynharler/.captaincode/shield-openshell/venv/bin/python",
+      "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py"
+    ],
+    "depends_on": [
+      "RUN-05"
+    ],
+    "enabled": true,
+    "id": "RUN-P1",
+    "kind": "agent",
+    "prompt": "/Users/martynharler/repos/lemma/run180/scripps-180/experiments/run-prompts/RUN-P1.md",
+    "requests": 120,
+    "requires": [],
+    "result_reads": [],
+    "seconds": 1800
+  }
+}
