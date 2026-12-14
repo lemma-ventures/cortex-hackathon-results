@@ -23,8 +23,8 @@
       "stage": "RUN-06"
     },
     "3caba74b-1cd1-4f17-8c0b-79450f0b2777": {
-      "active": true,
-      "cents": 1500,
+      "active": false,
+      "cents": 25,
       "deadline": 1797275072.275475,
       "requests": 120,
       "stage": "RUN-08"
@@ -49,6 +49,13 @@
       "deadline": 1797274099.237786,
       "requests": 120,
       "stage": "RUN-P3"
+    },
+    "a00c08eb-830c-4815-92e4-9635cbf93588": {
+      "active": true,
+      "cents": 1500,
+      "deadline": 1797275477.042497,
+      "requests": 120,
+      "stage": "RUN-FIG"
     },
     "ad42955a-306e-453e-ad09-66df7e672a31": {
       "active": false,

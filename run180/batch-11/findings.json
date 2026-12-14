@@ -9,19 +9,16 @@
     "Scientific and disclosure review are pending."
   ],
   "missing_or_failed": {
-    "RUN-08": {
-      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
-      "pid": 92706,
-      "request": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-08/request.json",
-      "reserved_cents": 1500,
-      "started_at": "2026-12-14T18:34:32.275746+00:00",
-      "status": "running"
-    },
     "RUN-10": {
       "status": "pending"
     },
     "RUN-FIG": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 16528,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-11/RUN-FIG/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T18:41:17.042783+00:00",
+      "status": "running"
     },
     "RUN-REP": {
       "status": "pending"
@@ -282,6 +279,62 @@
         "stage": "RUN-07",
         "uncertainties": [
           "Direct engagement/selectivity/structure unverified; MRT67307 BV2 toxicity (0ac6d71290c16091fe6a884e75a7dd7874530f70d74d84d1a3c2348d0a7313e5,row13G)."
+        ]
+      }
+    },
+    "RUN-08": {
+      "artifact_sha256": "9d58178b0e2bcf3b7b37815c7c29021002e6efb25dd9f725b1171d71993da331",
+      "evidence": {
+        "candidate": {
+          "shortlist": [
+            {
+              "action": "inhibitor",
+              "compound_id": "InvivoGen inh-h151",
+              "compound_name": "H-151",
+              "support": "qualified; paper-only",
+              "target": "STING/TMEM173"
+            }
+          ]
+        },
+        "claims": [
+          {
+            "locator": "rows3-173 C,F,AB",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "Abstain: no H-151/STING-pathway annotation in 171 records; aliases possible.",
+            "submission_id": "7c3638b77abd31ae",
+            "support": "inferred"
+          },
+          {
+            "locator": "pp6-9 Figs3,5m;ED7;p13",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 improved OLM/reduced plaques (ORM null) and preserved A\u03b2 uptake in WT, not MEF2C-KO iMGs.",
+            "submission_id": "b4e041b298557203;7cd37b9e989032ab",
+            "support": "observed"
+          },
+          {
+            "locator": "sheet1 row13 H,N,O",
+            "source_sha256": "0ac6d71290c16091fe6a884e75a7dd7874530f70d74d84d1a3c2348d0a7313e5",
+            "statement": "Exclude MRT67307: BV2 count 17.56%; phagocytosis confounded.",
+            "submission_id": "b4e041b298557203;7cd37b9e989032ab",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "disagreement": "abstain vs paper-only",
+          "duplicates": 3,
+          "missing": 0,
+          "packet_entries": 6,
+          "reviews": 2,
+          "unique": 3,
+          "unread": "2 oversized PDFs"
+        },
+        "disposition": "result",
+        "schema_version": 1,
+        "stage": "RUN-08",
+        "uncertainties": [
+          "No H-151 structure, engagement, potency/selectivity/exposure; systemic, unblinded (Lee pp11,13).",
+          "Falsify: structure; STING engagement; dose-response/selectivity; brain exposure.",
+          "MRT67307: MARK4, not STING (s001 row94 C,AB); cytotoxicity confounds."
         ]
       }
     },
