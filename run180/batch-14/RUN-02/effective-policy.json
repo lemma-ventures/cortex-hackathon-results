@@ -1,0 +1,158 @@
+{
+  "active_version": 2,
+  "config_revision": 4504405731293653809,
+  "hash": "d0d995f87d121bd214d7249d6d305283269ef4f90cfbc3339b4678162b1549dd",
+  "policy": {
+    "filesystem_policy": {
+      "include_workdir": true,
+      "read_only": [
+        "/bin",
+        "/usr",
+        "/lib",
+        "/etc",
+        "/proc",
+        "/dev/urandom",
+        "/tmp",
+        "/var/log"
+      ],
+      "read_write": [
+        "/dev/null"
+      ]
+    },
+    "landlock": {
+      "compatibility": "hard_requirement"
+    },
+    "network_middlewares": {
+      "captain-shield": {
+        "endpoints": {
+          "include": [
+            "openrouter.ai"
+          ]
+        },
+        "middleware": "captain-shield",
+        "name": "captain-shield",
+        "on_error": "fail_closed"
+      }
+    },
+    "network_policies": {
+      "_provider_scripps_exp01b_lane": {
+        "binaries": [
+          {
+            "path": "/usr/local/bin/opencode"
+          }
+        ],
+        "endpoints": [
+          {
+            "enforcement": "enforce",
+            "host": "openrouter.ai",
+            "port": 443,
+            "protocol": "rest",
+            "rules": [
+              {
+                "allow": {
+                  "method": "POST",
+                  "path": "/api/v1/chat/completions"
+                }
+              }
+            ]
+          }
+        ],
+        "name": "_provider_scripps_exp01b_lane"
+      },
+      "irods_mcp": {
+        "binaries": [
+          {
+            "path": "/usr/local/bin/opencode"
+          }
+        ],
+        "endpoints": [
+          {
+            "enforcement": "enforce",
+            "host": "irods.cortex.lemma.ventures",
+            "mcp": {
+              "max_body_bytes": 1572864,
+              "strict_tool_names": true,
+              "versions": [
+                "2025-03-26",
+                "2025-06-18"
+              ]
+            },
+            "path": "/mcp",
+            "port": 443,
+            "protocol": "mcp",
+            "rules": [
+              {
+                "allow": {
+                  "method": "initialize"
+                }
+              },
+              {
+                "allow": {
+                  "method": "notifications/initialized"
+                }
+              },
+              {
+                "allow": {
+                  "method": "ping"
+                }
+              },
+              {
+                "allow": {
+                  "method": "tools/list"
+                }
+              },
+              {
+                "allow": {
+                  "method": "tools/call",
+                  "tool": {
+                    "any": [
+                      "find_datasets",
+                      "list_collection",
+                      "fetch_object",
+                      "publish_result"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "name": "irods-mcp"
+      },
+      "model_lane": {
+        "binaries": [
+          {
+            "path": "/usr/local/bin/opencode"
+          }
+        ],
+        "endpoints": [
+          {
+            "enforcement": "enforce",
+            "host": "openrouter.ai",
+            "port": 443,
+            "protocol": "rest",
+            "rules": [
+              {
+                "allow": {
+                  "method": "POST",
+                  "path": "/api/v1/chat/completions"
+                }
+              }
+            ]
+          }
+        ],
+        "name": "model-lane-openrouter-kimi-fireworks"
+      }
+    },
+    "process": {
+      "run_as_group": "1000",
+      "run_as_user": "1000"
+    },
+    "version": 1
+  },
+  "policy_source": "sandbox",
+  "sandbox": "sr-d7fc52e9e717",
+  "scope": "sandbox",
+  "status": "effective",
+  "version": 2
+}

@@ -9,16 +9,13 @@
     "Scientific and disclosure review are pending."
   ],
   "missing_or_failed": {
-    "RUN-01": {
-      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
-      "pid": 66536,
-      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-01/request.json",
-      "reserved_cents": 1500,
-      "started_at": "2026-12-14T23:13:24.603312+00:00",
-      "status": "running"
-    },
     "RUN-02": {
-      "status": "pending"
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "pid": 75291,
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-02/request.json",
+      "reserved_cents": 1500,
+      "started_at": "2026-12-14T23:21:53.790670+00:00",
+      "status": "running"
     },
     "RUN-05": {
       "status": "pending"
@@ -52,6 +49,57 @@
     }
   },
   "mode": "live_execution",
-  "reports": {},
+  "reports": {
+    "RUN-01": {
+      "artifact_sha256": "38a1fa3ac30811c61ab011c5106a380bd9dfd32f7f5b19aadef18ea079ba5fc7",
+      "evidence": {
+        "candidate": {
+          "action": "inhibition",
+          "compound_id": "unknown",
+          "compound_name": "H-151",
+          "support": "observed",
+          "target": "STING"
+        },
+        "claims": [
+          {
+            "locator": "PDF pp.6-7, Fig.3",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 (15 mg/kg i.p., 3x/week, 4 months) improved spatial memory and lowered A\u03b2 plaques in aged 5xFAD mice.",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF pp.8-9, Fig.4; p.17",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "In SIM-A9, diABZI reduced A\u03b2 uptake and MEF2A/C binding; H-151 preserved both (10 \u00b5M each).",
+            "support": "observed"
+          },
+          {
+            "locator": "PDF pp.9-10, Fig.5",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "AD microglia had more nuclear IRF3 and less MEF2C; H-151 preserved A\u03b2 uptake in WT but not MEF2C-KO human iMGs.",
+            "support": "observed"
+          },
+          {
+            "locator": "Annotation rows 34,94,98",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "At 10 \u00b5M: MRT67307 stimulated HMC3/BV2 phagocytosis; UNC2025 inhibited both and was cytotoxic; TBOPP stimulated BV2.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "informer_compounds": 171,
+          "informer_targets": 98,
+          "papers": 2,
+          "sources_fetched": 5
+        },
+        "disposition": "result",
+        "schema_version": 1,
+        "stage": "RUN-01",
+        "uncertainties": [
+          "Systemic H-151; small human cohort; 5xFAD lacks tau. Informer: single-dose, limited selectivity."
+        ]
+      }
+    }
+  },
   "schema_version": 1
 }
