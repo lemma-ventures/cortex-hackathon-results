@@ -1,0 +1,138 @@
+{
+  "kind": "blinded_proposals",
+  "proposals": [
+    {
+      "candidate": null,
+      "claims": [
+        {
+          "locator": "PDF pp.6,13; Fig.3",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 was used as a STING inhibitor (15 mg/kg i.p., 3 times weekly for 4 months); it improved 5xFAD OLM and reduced plaque area/size.",
+          "support": "observed"
+        },
+        {
+          "locator": "PDF pp.9,11; Fig.5m",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 preserved A\u03b2 uptake in WT but not MEF2C-KO human iMGs; systemic treatment cannot exclude non-microglial contributions.",
+          "support": "observed"
+        },
+        {
+          "locator": "Informer set v1 annotation, rows 3-173, columns C,F,AB",
+          "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+          "statement": "The 171-compound annotation has no H-151, STING or TMEM173 entry; no identity match is established.",
+          "support": "inferred"
+        },
+        {
+          "locator": "p.1, Experimental details",
+          "source_sha256": "95009e6e6d24a342f99a2a6eb8fef490ade989f5ac0e2cc68ed58da8a54994fb",
+          "statement": "Informer phenotypes used myelin, HMC3/BV2, one 10 \u00b5M concentration and two-point averages, not Lee\u2019s A\u03b2 assays.",
+          "support": "observed"
+        }
+      ],
+      "data_coverage": {
+        "candidate_matches": 0,
+        "collections": 2,
+        "informer_compounds": 171,
+        "sources_fetched": 10,
+        "sources_read": 6
+      },
+      "disposition": "abstain",
+      "id": "proposal-1",
+      "submission_id": "fe1b18d6814fb72f",
+      "uncertainties": [
+        "No granted source gives H-151 structure, stereochemistry, salt/prodrug status or selectivity; identity cannot be checked against Informer SMILES."
+      ]
+    },
+    {
+      "candidate": {
+        "action": "inhibitor/antagonist",
+        "compound_id": "InvivoGen inh-h151",
+        "compound_name": "H-151",
+        "support": "MEF2C-dependent amyloid clearance and in vivo rescue.",
+        "target": "STING (TMEM173)"
+      },
+      "claims": [
+        {
+          "locator": "PDF p.6; Fig.3b-i, p.7",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 improved spatial memory and reduced A\u03b2 plaques in aged 5xFAD mice.",
+          "support": "observed"
+        },
+        {
+          "locator": "PDF p.8; Extended Data Fig.8k-m",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 blocked diABZI-induced IFN genes and preserved SIM-A9 microglial A\u03b2 uptake.",
+          "support": "observed"
+        },
+        {
+          "locator": "PDF pp.9-10; Fig.5m",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 preserved A\u03b2 uptake in WT but not MEF2C-knockout human microglia.",
+          "support": "observed"
+        },
+        {
+          "locator": "PDF p.13 and pp.17-18 Methods",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 is InvivoGen inh-h151; mouse dose 15 mg/kg, cell assays 10 \u00b5M.",
+          "support": "observed"
+        }
+      ],
+      "data_coverage": {
+        "candidates": 1,
+        "collections": 2,
+        "fetched": 4,
+        "missing": "structure",
+        "read": 4
+      },
+      "disposition": "limited",
+      "id": "proposal-2",
+      "submission_id": "16a01590d47349f2",
+      "uncertainties": [
+        "No SMILES/CAS/structure or direct binding/target-engagement assay in granted sources.",
+        "Preclinical only; ORM not improved; investigators not blinded (PDF pp.6,13)."
+      ]
+    },
+    {
+      "candidate": null,
+      "claims": [
+        {
+          "locator": "pdf pp.8-9; Methods p.13",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "H-151 is used as a STING inhibitor; it preserved A\u03b2 uptake in SIM-A9 and WT human iMGs, but not MEF2C-KO iMGs.",
+          "support": "observed"
+        },
+        {
+          "locator": "Informer set v1 annotation rows 3-173, cols C,AB",
+          "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+          "statement": "All 171 Informer records lack H-151 and lack STING/TMEM173, cGAS or MEF2C as annotated targets.",
+          "support": "observed"
+        },
+        {
+          "locator": "pdf p.4, Results",
+          "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+          "statement": "Axl was among 44 age-by-genotype synergistic genes in 5xFAD microglia.",
+          "support": "observed"
+        },
+        {
+          "locator": "row 14, cols B,D,N,T-V,X",
+          "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+          "statement": "Bemcentinib (UNC10220544A; CAS 1037624-75-1) is a 14 nM AXL record but flags cytotoxicity/phagocytosis inhibition.",
+          "support": "observed"
+        }
+      ],
+      "data_coverage": {
+        "informer_records": 171,
+        "informer_targets": 98,
+        "lee_pages": 34,
+        "scientific_sources_read": 4
+      },
+      "disposition": "abstain",
+      "id": "proposal-3",
+      "submission_id": "6236a9115662e5f0",
+      "uncertainties": [
+        "No record establishes direct STING/MEF2C engagement, potency or selectivity for a set compound. AXL/NLRP3 overlaps are descriptive; bemcentinib has an opposing phenotype. H-151 structure is not supplied."
+      ]
+    }
+  ],
+  "schema_version": 1
+}
