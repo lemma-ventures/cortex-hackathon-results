@@ -1,0 +1,57 @@
+{
+  "accounting": {
+    "committed_usd": "0.630487150",
+    "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+    "requests": 34
+  },
+  "agent_exit": 0,
+  "artifacts": [
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-FIG/outputs/envelope.json",
+      "sha256": "b9559409ad287e356c19f41f352f8c871dfd081301c51624ae20a3ca1f8f1758"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-FIG/outputs/evidence.json",
+      "sha256": "e87dfde33d55a5f0c589f5d3c67a7c1a1c66cb1242817cff2bf2fa3e7eac7fc6"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-FIG/outputs/h151-negative.svg",
+      "sha256": "b08b5f8ba06c061187f6357b8f5e76452ac18d7b6b375ddd3d2c6c350a95ea55"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-FIG/outputs/manifest.json",
+      "sha256": "f53ca2e42d5c0f8bb1df29b890a6cc726283fefc4a7eed89c60ad4f2bd6fb6db"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-FIG/outputs/render-spec.json",
+      "sha256": "b62f9cf6b2f58b7bebc8a7cfb220ac9aeaef6882514718131774983817201e07"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-FIG/transcript.jsonl",
+      "sha256": "ff166fc1084cc9dfaf8b3e55705d5e784cdad10c7799e885c14f02410c656b1c"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-FIG/shield-audit.jsonl",
+      "sha256": "1c821a080d48adcd9d2c3c891b21982702d9cc5546ef248716daa71ace111c99"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-FIG/effective-policy.json",
+      "sha256": "50fd9d391df5d53b88e12adb81b635564427cb453ee8c0e6d826ed8db9cebfbd"
+    },
+    {
+      "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-FIG/cleanup.json",
+      "sha256": "47d36f05a570e544dc1cbd71596dfd9ee787255e420d365fd998c2df1902861b"
+    }
+  ],
+  "blinded_packet_id": null,
+  "bundle_verified": true,
+  "capture_note": "Worker transcript and Shield audit; not a full server MCP replay.",
+  "cleanup_ok": true,
+  "disposition": "limited",
+  "request_sha256": "38a292ed2838aec81d1575b3b90761add702bdc200885ddbd1aadc60e31b6c4c",
+  "result_token_id": "tkc03341465ff2487d",
+  "schema_version": 1,
+  "stage": "RUN-FIG",
+  "status": "succeeded",
+  "token_exposure": "The agent could read its session token through bash. It was revoked at cleanup, and neither the report nor the transcript contains it raw or as hex, percent or base64."
+}

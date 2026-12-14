@@ -9,19 +9,9 @@
     "Scientific and disclosure review are pending."
   ],
   "missing_or_failed": {
-    "RUN-10": {
-      "status": "pending"
-    },
-    "RUN-FIG": {
-      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
-      "pid": 24567,
-      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-FIG/request.json",
-      "reserved_cents": 1500,
-      "started_at": "2026-12-14T20:14:53.097750+00:00",
-      "status": "running"
-    },
     "RUN-REP": {
-      "status": "pending"
+      "reason": "Insufficient time before cleanup/report cutoff.",
+      "status": "deadline"
     }
   },
   "mode": "live_execution",
@@ -322,6 +312,63 @@
         "uncertainties": [
           "RUN-06 qualified H-151; RUN-07 rejected identity. No structure, direct engagement or selectivity; systemic effects/no blinding.",
           "Follow-up: structure/SMILES, STING engagement, pathway-blockade rescue. Duplicates counted once"
+        ]
+      }
+    },
+    "RUN-FIG": {
+      "artifact_sha256": "e87dfde33d55a5f0c589f5d3c67a7c1a1c66cb1242817cff2bf2fa3e7eac7fc6",
+      "evidence": {
+        "candidate": {
+          "shortlist": [
+            {
+              "action": "inhibitor",
+              "compound_id": "InvivoGen inh-h151",
+              "compound_name": "H-151",
+              "inchikey": "unknown",
+              "structure": "unknown",
+              "support": "preclinical;unmatched",
+              "target": "STING (TMEM173)"
+            }
+          ]
+        },
+        "claims": [
+          {
+            "locator": "candidate.shortlist[0]; uncertainties[0]",
+            "source_sha256": "d5854cc8555553b177519e7c2a526cc3182546162c740a3be7d9e8c3558de14f",
+            "statement": "H-151 is the sole tentative shortlist entry; identity is unmatched and no structure was supplied.",
+            "submission_id": "16a01590d47349f2",
+            "support": "observed"
+          },
+          {
+            "locator": "pdf_page 6, STING blockade improves memory and lowers Ab",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 15 mg/kg three times weekly for 4 months improved OLM and reduced Ab plaque area/size in aged 5xFAD mice.",
+            "support": "observed"
+          },
+          {
+            "locator": "pdf_pages 9-10, Fig.5m",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 preserved Ab uptake in WT human iMGs under diABZI but not MEF2C-KO iMGs.",
+            "support": "observed"
+          }
+        ],
+        "data_coverage": {
+          "figures_drawn": 1,
+          "inchikeys_compared": 0,
+          "informer_rows": 173,
+          "lee_pages_read": [
+            6,
+            9,
+            10
+          ],
+          "molecular_graphs": 0,
+          "shortlist": 1
+        },
+        "disposition": "limited",
+        "schema_version": 1,
+        "stage": "RUN-FIG",
+        "uncertainties": [
+          "Missing verified H-151 SMILES/InChI/molfile; stereo and InChIKeys not reconstructable. Informer rows 1-173 have no H-151 entry. Negative figure; no graph invented."
         ]
       }
     },

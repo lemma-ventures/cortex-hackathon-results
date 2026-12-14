@@ -1,12 +1,12 @@
 {
-  "complete": false,
+  "complete": true,
   "cost_note": "Reservations are upper bounds, not billed cost. A cleaned-up stage keeps what its Shield audit committed, including the full hold of any reply without a bill.",
   "deadline": "2026-12-14T13:00:00-08:00",
   "experiment_mode": "discovery",
   "kind": "experiment_batch_report",
   "mode": "live_execution",
   "plan_sha256": "99a9d24ec59d6ea936b28330d56ee478b92f176520cedf20671d01cd613339a1",
-  "reserved_cents": 2053,
+  "reserved_cents": 617,
   "schema_version": 1,
   "scientific_acceptance": false,
   "stages": {
@@ -147,15 +147,39 @@
       "status": "skipped"
     },
     "RUN-10": {
-      "status": "pending"
+      "accounting": null,
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "ended_at": "2026-12-14T20:23:31.147557+00:00",
+      "pid": 31750,
+      "reason": "Verified execution output; human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-10/result.json",
+        "sha256": "b475c6ece67ca18f9db8429292c925e33eeafbfa87e9169dcfbd65ccbcde5f99"
+      },
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-10/request.json",
+      "reserved_cents": 0,
+      "started_at": "2026-12-14T20:23:30.923155+00:00",
+      "status": "succeeded"
     },
     "RUN-FIG": {
+      "accounting": {
+        "committed_usd": "0.630487150",
+        "cost_note": "Unpriced replies retain their full reservation; this is not the provider invoice.",
+        "requests": 34
+      },
       "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 64,
+      "ended_at": "2026-12-14T20:23:29.455305+00:00",
       "pid": 24567,
+      "reason": "Verified execution output; its sources did not cover part of the question, see uncertainties. Human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-FIG/result.json",
+        "sha256": "5d1e3034a443e35adecc61403fa82e9f5586228b4dea35067ade64ed486c3a12"
+      },
       "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-FIG/request.json",
       "reserved_cents": 1500,
       "started_at": "2026-12-14T20:14:53.097750+00:00",
-      "status": "running"
+      "status": "succeeded"
     },
     "RUN-P1": {
       "accounting": {
@@ -222,9 +246,10 @@
       "status": "skipped"
     },
     "RUN-REP": {
-      "status": "pending"
+      "reason": "Insufficient time before cleanup/report cutoff.",
+      "status": "deadline"
     }
   },
   "total_cents": 12000,
-  "updated_at": "2026-12-14T20:14:53.108179+00:00"
+  "updated_at": "2026-12-14T20:23:31.205414+00:00"
 }

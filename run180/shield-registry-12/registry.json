@@ -2,8 +2,8 @@
   "deadline": 1797281610.0,
   "entries": {
     "01dfc601-01b3-422b-a6c3-f889598fb920": {
-      "active": true,
-      "cents": 1500,
+      "active": false,
+      "cents": 64,
       "deadline": 1797281093.09746,
       "requests": 120,
       "stage": "RUN-FIG"
