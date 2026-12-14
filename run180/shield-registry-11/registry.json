@@ -51,8 +51,8 @@
       "stage": "RUN-P3"
     },
     "a00c08eb-830c-4815-92e4-9635cbf93588": {
-      "active": true,
-      "cents": 1500,
+      "active": false,
+      "cents": 40,
       "deadline": 1797275477.042497,
       "requests": 120,
       "stage": "RUN-FIG"
