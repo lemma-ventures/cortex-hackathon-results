@@ -17,14 +17,6 @@
       "started_at": "2026-12-14T19:59:41.754802+00:00",
       "status": "running"
     },
-    "RUN-07": {
-      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
-      "pid": 9225,
-      "request": "/Users/martynharler/repos/lemma/run180/private/batch-12/RUN-07/request.json",
-      "reserved_cents": 1500,
-      "started_at": "2026-12-14T19:59:41.767376+00:00",
-      "status": "running"
-    },
     "RUN-08": {
       "status": "pending"
     },
@@ -180,6 +172,54 @@
         "uncertainties": [
           "No direct pathway modulator is established; myelin uptake resemblance is not a target match.",
           "Two oversized PDFs were not fetched; processed paper text was reviewed."
+        ]
+      }
+    },
+    "RUN-07": {
+      "artifact_sha256": "c79bc97caa3bd4531de8834dff9267c29a7fdde25f98c23fadfd6f9cb285e6bc",
+      "evidence": {
+        "candidate": null,
+        "claims": [
+          {
+            "locator": "rows 3-173; row 14, cols N,T-V,X,AB",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "ACCEPT abstention: no STING/H-151 match; AXL is descriptive and bemcentinib inhibits phagocytosis/flags cytotoxicity.",
+            "submission_id": "6236a9115662e5f0",
+            "support": "inferred"
+          },
+          {
+            "locator": "rows 3-173; cols C,F,AB",
+            "source_sha256": "f75d97003899273d1f4b16e0b8878f13ca016ca5a46e0455e9623be1121f5147",
+            "statement": "REJECT match: H-151 has supportive biology but is absent from the Informer set, so identity fails.",
+            "submission_id": "16a01590d47349f2",
+            "support": "inferred"
+          },
+          {
+            "locator": "pdf_pages 6,9-10; Fig.5m",
+            "source_sha256": "e9e4d96256a5060578d643f1c9020e3b660e73b17af4acbef5e3c009a99ab079",
+            "statement": "H-151 improved OLM/reduced plaques and preserved A\u03b2 uptake in WT but not MEF2C-KO human iMGs.",
+            "submission_id": "16a01590d47349f2",
+            "support": "observed"
+          },
+          {
+            "locator": "page 1, Experimental details",
+            "source_sha256": "95009e6e6d24a342f99a2a6eb8fef490ade989f5ac0e2cc68ed58da8a54994fb",
+            "statement": "ACCEPT abstention: myelin BV2/HMC3 screening cannot establish an A\u03b2/STING compound match.",
+            "submission_id": "fe1b18d6814fb72f",
+            "support": "inferred"
+          }
+        ],
+        "data_coverage": {
+          "missing": 0,
+          "proposals": 3,
+          "reviewed": 3,
+          "sources": 5
+        },
+        "disposition": "abstain",
+        "schema_version": 1,
+        "stage": "RUN-07",
+        "uncertainties": [
+          "No H-151 structure, direct engagement or selectivity; systemic treatment permits nonmicroglial effects (Lee pdf_page 11)."
         ]
       }
     },

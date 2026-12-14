@@ -23,8 +23,8 @@
       "stage": "RUN-P1"
     },
     "cc16767f-7498-4435-b4aa-e78950acefc1": {
-      "active": true,
-      "cents": 1500,
+      "active": false,
+      "cents": 40,
       "deadline": 1797280181.767245,
       "requests": 120,
       "stage": "RUN-07"
