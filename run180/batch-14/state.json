@@ -1,8 +1,9 @@
 {
   "cleanup_failed": false,
+  "finished_at": "2026-12-15T01:44:56.981216+00:00",
   "plan_sha256": "156fae57a69b9e99556e6bd2d02b02f1db8ea2918693e934313156fce13aa48c",
   "rehearsal": false,
-  "reserved_cents": 3135,
+  "reserved_cents": 1706,
   "schema_version": 1,
   "stages": {
     "RUN-00": {
@@ -142,15 +143,30 @@
       "status": "skipped"
     },
     "RUN-10": {
-      "status": "pending"
+      "accounting": null,
+      "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "ended_at": "2026-12-15T01:44:56.930821+00:00",
+      "pid": 9598,
+      "reason": "Verified execution output; human review pending.",
+      "receipt": {
+        "path": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-10/result.json",
+        "sha256": "23f78005734d079c363e86839f113844099333e1cb92385ca1c3b552987e074f"
+      },
+      "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-10/request.json",
+      "reserved_cents": 0,
+      "started_at": "2026-12-15T01:44:56.707256+00:00",
+      "status": "succeeded"
     },
     "RUN-FIG": {
       "boot": "{ sec = 1795119808, usec = 530692 } Thu Nov 19 12:23:28 2026",
+      "committed_cents": 71,
+      "ended_at": "2026-12-15T01:44:55.217989+00:00",
       "pid": 2760,
+      "reason": "Executor exited 2; no paid retry.",
       "request": "/Users/martynharler/repos/lemma/run180/private/batch-14/RUN-FIG/request.json",
       "reserved_cents": 1500,
       "started_at": "2026-12-14T23:53:07.955203+00:00",
-      "status": "running"
+      "status": "failed"
     },
     "RUN-P1": {
       "accounting": {
@@ -217,9 +233,10 @@
       "status": "skipped"
     },
     "RUN-REP": {
-      "status": "pending"
+      "reason": "A prerequisite did not produce a verified result.",
+      "status": "blocked"
     }
   },
   "started_at": "2026-12-14T23:13:24.598916+00:00",
-  "updated_at": "2026-12-14T23:53:07.965097+00:00"
+  "updated_at": "2026-12-15T01:44:56.983316+00:00"
 }

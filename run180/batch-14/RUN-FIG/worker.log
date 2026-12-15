@@ -1,0 +1,27 @@
+native adapter failed: urllib.error.HTTPError: HTTP Error 401: Unauthorized
+Traceback (most recent call last):
+  File "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py", line 628, in main
+    return execute(request)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/native.py", line 572, in execute
+    client.start()
+  File "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/mcp.py", line 40, in start
+    self.post('initialize', {'protocolVersion': '2025-06-18', 'capabilities': {},
+  File "/Users/martynharler/repos/lemma/run180/scripps-180/scripts/experiment_runs/mcp.py", line 30, in post
+    with opener.open(request, timeout=self.timeout) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/martynharler/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/martynharler/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/Users/martynharler/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/martynharler/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/Users/martynharler/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 401: Unauthorized

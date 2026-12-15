@@ -9,8 +9,8 @@
       "stage": "RUN-P1"
     },
     "0aa90497-0da4-48d1-946e-5744e7ca7537": {
-      "active": true,
-      "cents": 1500,
+      "active": false,
+      "cents": 71,
       "deadline": 1797294187.954935,
       "requests": 120,
       "stage": "RUN-FIG"
